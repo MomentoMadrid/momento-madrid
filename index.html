@@ -87,7 +87,7 @@
     .brand img{width:46px;height:46px;object-fit:contain;border-radius:8px}
     .navlinks{display:flex;gap:28px;color:var(--muted);font-size:13px}
     .navlinks a:hover,.text-link:hover{color:var(--accent)}
-    .nav-actions{display:flex;align-items:center;gap:9px}
+    .nav-actions{display:flex;align-items:center;gap:9px}.archive-nav-btn{display:inline-flex;align-items:center;border:1px solid var(--accent);border-radius:999px;padding:8px 13px;color:var(--text);font-size:12px;white-space:nowrap;transition:.2s}.archive-nav-btn:hover{background:var(--accent);color:var(--accent-contrast)}
     .icon-btn,.lang-btn{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;padding:9px 13px;font-size:12px}
     .icon-btn:hover,.lang-btn:hover{border-color:var(--accent)}
     .hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(340px,.92fr);gap:22px;padding:34px 0 52px;min-height:620px}
@@ -172,7 +172,7 @@
     .social-copy strong{display:block;font-size:13px}
     .social-copy small{display:block;color:var(--muted);font-size:10px;direction:ltr;text-align:right}
     @media(max-width:640px){.floating-theme{top:78px;left:12px;padding:9px 12px;font-size:11px}.social-links{grid-template-columns:1fr}.contact-head h2{font-size:21px}}
-    @media(max-width:850px){.hero{grid-template-columns:1fr;min-height:0}.hero-photo{min-height:480px;order:0}.hero-panel{order:1}.themes-grid{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}}
+    @media(max-width:850px){.navlinks{display:none}.archive-nav-btn{padding:7px 10px;font-size:11px}.hero{grid-template-columns:1fr;min-height:0}.hero-photo{min-height:480px;order:0}.hero-panel{order:1}.themes-grid{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}}
     @media(max-width:560px){.container{width:min(100% - 24px,1180px)}.nav{height:66px}.brand{font-size:12px}.brand img{width:38px;height:38px}.hero{padding-top:16px;gap:12px}.hero-photo{min-height:390px}.hero-panel{padding:24px}.themes-grid{gap:9px}.theme-card{min-height:190px}.theme-card img,.theme-card .shade{height:122px}.theme-info{padding:10px}.articles{grid-template-columns:1fr}.section{padding:30px 0}.section-head h2{font-size:21px}.about-strip{align-items:flex-start;flex-direction:column}.theme-options{grid-template-columns:1fr}.lang-btn{padding:8px 10px}}
   </style>
 
@@ -237,6 +237,7 @@
       <a href="#about" data-fa="درباره ما" data-en="About">درباره ما</a>
     </nav>
     <div class="nav-actions">
+      <a class="archive-nav-btn" href="matches/" data-fa="آرشیو مسابقات" data-en="Match Archive">آرشیو مسابقات</a>
       <button class="lang-btn" id="langToggle">EN</button>
     </div>
   </div>
