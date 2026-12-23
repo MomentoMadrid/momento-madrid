@@ -117,48 +117,7 @@
     @media(max-width:560px){.container{width:min(100% - 24px,1180px)}.nav{height:66px}.brand{font-size:12px}.brand img{width:38px;height:38px}.hero{padding-top:16px;gap:12px}.hero-photo{min-height:390px}.hero-panel{padding:24px}.themes-grid{gap:9px}.theme-card{min-height:190px}.theme-card img,.theme-card .shade{height:122px}.theme-info{padding:10px}.articles{grid-template-columns:1fr}.section{padding:30px 0}.section-head h2{font-size:21px}.about-strip{align-items:flex-start;flex-direction:column}.theme-options{grid-template-columns:1fr}.lang-btn{padding:8px 10px}}
   </style>
 
-<style id="tactical-room-styles">
-
-  /* THE TACTICAL ROOM */
-  .tactical-intro{max-width:680px;color:var(--muted);font-size:13px;margin:0 0 22px}
-  .tactical-shell{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(230px,.55fr);gap:16px;align-items:stretch}
-  .tactical-board{background:linear-gradient(145deg,#173b2b,#102c21);border:1px solid rgba(213,174,77,.38);border-radius:16px;padding:12px;min-width:0;box-shadow:var(--shadow)}
-  .pitch{position:relative;width:100%;aspect-ratio:1.55/1;overflow:hidden;border:1px solid rgba(255,255,255,.72);border-radius:5px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 10%,transparent 10% 20%),#17432f;touch-action:pan-y}
-  .pitch:before{content:"";position:absolute;inset:0 50%;border-left:1px solid rgba(255,255,255,.7)}
-  .pitch:after{content:"";position:absolute;width:18%;aspect-ratio:1;border:1px solid rgba(255,255,255,.7);border-radius:50%;left:41%;top:50%;transform:translateY(-50%)}
-  .pitch-line{position:absolute;border:1px solid rgba(255,255,255,.7);pointer-events:none}
-  .pitch-line.outer{inset:0}
-  .pitch-line.box-left{left:0;top:21%;height:58%;width:16%}
-  .pitch-line.box-right{right:0;top:21%;height:58%;width:16%}
-  .pitch-line.six-left{left:0;top:36%;height:28%;width:6%}
-  .pitch-line.six-right{right:0;top:36%;height:28%;width:6%}
-  .pitch-line.center-dot{width:5px;height:5px;border:0;border-radius:50%;background:#fff;left:50%;top:50%;transform:translate(-50%,-50%)}
-  .pitch-label{position:absolute;top:9px;left:12px;color:rgba(255,255,255,.65);font-size:9px;letter-spacing:1.5px;direction:ltr}
-  .player-dot{position:absolute;z-index:3;width:clamp(25px,3.2vw,36px);height:clamp(25px,3.2vw,36px);border:2px solid rgba(255,255,255,.9);border-radius:50%;display:grid;place-items:center;transform:translate(-50%,-50%);font:800 10px/1 Arial,sans-serif;cursor:grab;user-select:none;touch-action:none;box-shadow:0 2px 8px #0008}
-  .player-dot.home{background:#f4f1e9;color:#171717}
-  .player-dot.away{background:#a82f39;color:#fff;border-color:#ffd9d9}
-  .player-dot:active{cursor:grabbing;z-index:5;scale:1.12}
-  .player-dot small{position:absolute;top:calc(100% + 3px);white-space:nowrap;font:700 8px/1.2 Arial,sans-serif;color:#fff;text-shadow:0 1px 3px #000;pointer-events:none}
-  .tactical-controls{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px;align-items:center}
-  .tactical-controls button{border:1px solid rgba(255,255,255,.2);background:rgba(0,0,0,.2);color:#fff;border-radius:7px;padding:8px 11px;font-size:11px}
-  .tactical-controls button.active,.tactical-controls button.primary{background:var(--accent);border-color:var(--accent);color:#17130a;font-weight:800}
-  .tactical-controls button:disabled{opacity:.4;cursor:not-allowed}
-  .tactical-side{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:20px;display:flex;flex-direction:column;justify-content:space-between;min-height:100%}
-  .phase-kicker{font-size:10px;letter-spacing:1.8px;color:var(--accent);font-weight:800}
-  .tactical-side h3{font-size:20px;line-height:1.5;margin:8px 0}
-  .tactical-side p{font-size:12px;color:var(--muted);margin:0}
-  .tactical-legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px;font-size:10px;color:var(--muted)}
-  .legend-item{display:flex;align-items:center;gap:6px}
-  .legend-dot{width:9px;height:9px;border-radius:50%;background:#f4f1e9}.legend-dot.red{background:#a82f39}
-  .tactical-hint{font-size:10px;color:var(--muted);margin-top:12px}
-  .tactical-progress{height:3px;background:var(--line);border-radius:9px;margin-top:12px;overflow:hidden}
-  .tactical-progress span{display:block;width:0;height:100%;background:var(--accent);transition:width .2s}
-  @media(max-width:850px){.tactical-shell{grid-template-columns:1fr}.tactical-side{min-height:190px}}
-  @media(max-width:560px){.tactical-board{padding:7px}.pitch{aspect-ratio:1.18/1}.player-dot{width:25px;height:25px;font-size:9px}.player-dot small{font-size:7px}.tactical-side{padding:16px}}
-
-  </style>
-
-    <style id="theme-gateway-styles">
+<style id="theme-gateway-styles">
     body.gateway-open{overflow:hidden}
     .theme-gateway{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:22px;background:radial-gradient(ellipse at 50% 0%,rgba(213,174,77,.13),transparent 42%),rgba(7,8,10,.97);backdrop-filter:blur(20px);overflow:auto}
     .gateway-panel{width:min(920px,100%);max-height:calc(100vh - 44px);overflow:auto;padding:clamp(22px,4vw,42px);border:1px solid rgba(255,255,255,.13);border-radius:24px;background:linear-gradient(145deg,rgba(30,30,30,.97),rgba(12,12,12,.98));box-shadow:0 30px 100px rgba(0,0,0,.55);text-align:center;animation:gateway-in .55s cubic-bezier(.2,.8,.2,1) both}
@@ -214,8 +173,7 @@
     </a>
     <nav class="navlinks" aria-label="ناوبری">
       <a href="#home" data-fa="خانه" data-en="Home">خانه</a>
-      <a href="#tactical-room" data-fa="اتاق تاکتیک" data-en="Tactical Room">اتاق تاکتیک</a>
-      <a href="#analysis" data-fa="تحلیل‌ها" data-en="Analysis">تحلیل‌ها</a>
+<a href="#analysis" data-fa="تحلیل‌ها" data-en="Analysis">تحلیل‌ها</a>
       <a href="#about" data-fa="درباره ما" data-en="About">درباره ما</a>
     </nav>
     <div class="nav-actions">
@@ -246,44 +204,6 @@
   </section>
 
 
-
-  <section class="container section" id="tactical-room">
-    <div class="section-head">
-      <div><div class="eyebrow">THE TACTICAL ROOM</div><h2 data-fa="بازی را متفاوت ببین." data-en="See the game differently.">بازی را متفاوت ببین.</h2></div>
-      <p data-fa="ساختارها، فضاها و تغییرات درون بازی" data-en="Structures, spaces and in-game changes">ساختارها، فضاها و تغییرات درون بازی</p>
-    </div>
-    <p class="tactical-intro" data-fa="یک زمین تاکتیکی دوبعدی برای دیدن شکل تیم در فازهای مختلف بازی. بازیکنان را روی زمین جابه‌جا کن، فازها را تغییر بده و حرکت نمونه را مرحله‌به‌مرحله ببین." data-en="A two-dimensional tactical board to explore team shapes in different phases. Drag players, switch phases and play a sample movement step by step.">یک زمین تاکتیکی دوبعدی برای دیدن شکل تیم در فازهای مختلف بازی. بازیکنان را روی زمین جابه‌جا کن، فازها را تغییر بده و حرکت نمونه را مرحله‌به‌مرحله ببین.</p>
-    <div class="tactical-shell">
-      <div class="tactical-board">
-        <div class="pitch" id="tacticalPitch" aria-label="Interactive tactical football pitch">
-          <div class="pitch-line outer"></div><div class="pitch-line box-left"></div><div class="pitch-line box-right"></div>
-          <div class="pitch-line six-left"></div><div class="pitch-line six-right"></div><div class="pitch-line center-dot"></div>
-          <div class="pitch-label">MOMENTO · TACTICAL BOARD</div>
-          <svg id="tacticalArrows" viewBox="0 0 1000 645" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;overflow:visible"></svg>
-          <div id="tacticalPlayers"></div>
-        </div>
-        <div class="tactical-controls">
-          <button type="button" class="active" data-phase="build" data-fa="ساخت بازی" data-en="Build-up">ساخت بازی</button>
-          <button type="button" data-phase="defend" data-fa="ساختار دفاعی" data-en="Defensive">ساختار دفاعی</button>
-          <button type="button" data-phase="transition" data-fa="ترنزیشن" data-en="Transition">ترنزیشن</button>
-          <button type="button" class="primary" id="tacticalPlay" data-fa="▶ پخش حرکت" data-en="▶ Play movement">▶ پخش حرکت</button>
-          <button type="button" id="tacticalReset" data-fa="بازنشانی" data-en="Reset">بازنشانی</button>
-        </div>
-        <div class="tactical-progress"><span id="tacticalProgress"></span></div>
-      </div>
-      <aside class="tactical-side">
-        <div>
-          <div class="phase-kicker" id="tacticalKicker">01 / BUILD-UP</div>
-          <h3 id="tacticalTitle" data-fa="شروع حمله از عقب" data-en="Building from the back">شروع حمله از عقب</h3>
-          <p id="tacticalDescription" data-fa="در این نمونه آموزشی، مدافعان عرض می‌دهند و هافبک‌ها برای ایجاد خطوط پاس در زوایای متفاوت قرار می‌گیرند. بازیکنان روی زمین قابل جابه‌جایی‌اند." data-en="In this illustrative example, the defenders provide width while midfielders position themselves at different passing angles. Players can be dragged around the pitch.">در این نمونه آموزشی، مدافعان عرض می‌دهند و هافبک‌ها برای ایجاد خطوط پاس در زوایای متفاوت قرار می‌گیرند. بازیکنان روی زمین قابل جابه‌جایی‌اند.</p>
-        </div>
-        <div>
-          <div class="tactical-legend"><span class="legend-item"><i class="legend-dot"></i><span data-fa="تیم صاحب توپ" data-en="Home team">تیم صاحب توپ</span></span><span class="legend-item"><i class="legend-dot red"></i><span data-fa="تیم مقابل" data-en="Opposition">تیم مقابل</span></span></div>
-          <div class="tactical-hint" data-fa="برای تغییر موقعیت، مهره‌ها را بکش و رها کن. این چینش صرفاً نمونه نمایشی است، نه ترکیب یک مسابقه واقعی." data-en="Drag players to reposition them. This is a demo shape, not a real match line-up.">برای تغییر موقعیت، مهره‌ها را بکش و رها کن. این چینش صرفاً نمونه نمایشی است، نه ترکیب یک مسابقه واقعی.</div>
-        </div>
-      </aside>
-    </div>
-  </section>
 
   <section class="container section" id="analysis">
     <div class="section-head">
@@ -376,79 +296,6 @@ function chooseTheme(id){
  sessionStorage.setItem("mm-theme-reload-pass","1");
  window.setTimeout(()=>window.location.reload(),1450);
 }
-
-/* Interactive Tactical Room demo */
-(()=>{
- const pitch=document.getElementById("tacticalPitch");
- if(!pitch)return;
- const playersHost=document.getElementById("tacticalPlayers");
- const arrows=document.getElementById("tacticalArrows");
- const progress=document.getElementById("tacticalProgress");
- const playBtn=document.getElementById("tacticalPlay");
- const descriptions={
-  build:{k:"01 / BUILD-UP",title:{fa:"شروع حمله از عقب",en:"Building from the back"},desc:{fa:"در این نمونه آموزشی، مدافعان عرض می‌دهند و هافبک‌ها برای ایجاد خطوط پاس در زوایای متفاوت قرار می‌گیرند.",en:"In this illustrative example, defenders provide width while midfielders create different passing angles."}},
-  defend:{k:"02 / DEFENSIVE SHAPE",title:{fa:"فشرده‌سازی فضای مرکزی",en:"Protecting the centre"},desc:{fa:"تیم بدون توپ فشرده‌تر می‌شود؛ فاصله خطوط کاهش پیدا می‌کند و بازیکنان کناری برای بستن مسیرهای پاس آماده‌اند.",en:"Without the ball, the team becomes compact, reducing vertical distances and closing central passing lanes."}},
-  transition:{k:"03 / TRANSITION",title:{fa:"حرکت سریع پس از توپ‌گیری",en:"The first seconds after recovery"},desc:{fa:"پس از توپ‌گیری، نزدیک‌ترین بازیکنان گزینه پاس رو به جلو می‌سازند و نفرات کناری برای حمله به فضا حرکت می‌کنند.",en:"After winning the ball, nearby players offer forward options while wide players attack the available space."}}
- };
- const base={
-  build:[["T","home",7,50],["D","home",20,18],["D","home",20,39],["D","home",20,61],["D","home",20,82],["M","home",43,29],["M","home",42,70],["M","home",58,48],["F","home",73,18],["F","home",76,50],["F","home",73,82]],
-  defend:[["T","home",7,50],["D","home",17,27],["D","home",18,43],["D","home",18,58],["D","home",17,73],["M","home",35,25],["M","home",35,45],["M","home",35,56],["M","home",35,75],["F","home",53,39],["F","home",53,62]],
-  transition:[["T","home",7,50],["D","home",19,20],["D","home",18,40],["D","home",18,60],["D","home",19,80],["M","home",39,35],["M","home",36,65],["M","home",57,45],["F","home",69,18],["F","home",66,52],["F","home",72,82]]
- };
- const away=[["GK","away",92,50],["D","away",78,20],["D","away",80,40],["D","away",80,60],["D","away",78,80],["M","away",62,30],["M","away",64,50],["M","away",62,70],["F","away",48,22],["F","away",48,50],["F","away",48,78]];
- let phase="build",dots=[],timer=null,step=0;
- function currentLang(){return document.documentElement.lang==="en"?"en":"fa"}
- function draw(){
-  playersHost.innerHTML="";
-  dots=[];
-  [...base[phase],...away].forEach((p,i)=>{
-   const el=document.createElement("div");el.className="player-dot "+p[1];el.textContent=p[0];
-   el.style.left=p[2]+"%";el.style.top=p[3]+"%";el.dataset.x=p[2];el.dataset.y=p[3];
-   if(i<11){const small=document.createElement("small");small.textContent=["GK","RB","RCB","LCB","LB","DM","CM","AM","RW","ST","LW"][i];el.appendChild(small)}
-   makeDraggable(el);playersHost.appendChild(el);dots.push(el);
-  });
-  drawArrows(phase);
- }
- function makeDraggable(el){
-  let start=null;
-  el.addEventListener("pointerdown",e=>{start={x:e.clientX,y:e.clientY};el.setPointerCapture(e.pointerId)});
-  el.addEventListener("pointermove",e=>{
-   if(!start)return;
-   const r=pitch.getBoundingClientRect(),x=Math.max(2,Math.min(98,(e.clientX-r.left)/r.width*100)),y=Math.max(4,Math.min(96,(e.clientY-r.top)/r.height*100));
-   el.style.left=x+"%";el.style.top=y+"%";el.dataset.x=x;el.dataset.y=y;
-  });
-  const stop=()=>{start=null};el.addEventListener("pointerup",stop);el.addEventListener("pointercancel",stop);
- }
- function drawArrows(which){
-  const paths=which==="build"?[[20,39,43,29],[20,61,42,70],[58,48,73,50]]:which==="defend"?[[53,39,35,25],[53,62,35,75],[64,50,48,50]]:[[39,35,69,18],[36,65,72,82],[57,45,76,50]];
-  arrows.innerHTML='<defs><marker id="tArrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="none" stroke="#e2bd5e" stroke-width="1.2"/></marker></defs>'+paths.map(p=>'<path d="M'+p[0]*10+','+p[1]*6.45+' L'+p[2]*10+','+p[3]*6.45+'" fill="none" stroke="#e2bd5e" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#tArrow)" opacity=".95"/>').join("");
- }
- function setPhase(next){
-  stop();phase=next;step=0;draw();
-  const d=descriptions[phase],l=currentLang();
-  document.getElementById("tacticalKicker").textContent=d.k;
-  document.getElementById("tacticalTitle").textContent=d.title[l];
-  document.getElementById("tacticalDescription").textContent=d.desc[l];
-  document.querySelectorAll("[data-phase]").forEach(b=>b.classList.toggle("active",b.dataset.phase===phase));
-  progress.style.width="0%";
- }
- function stop(){if(timer){clearInterval(timer);timer=null}playBtn.textContent=currentLang()==="en"?"▶ Play movement":"▶ پخش حرکت"}
- function play(){
-  if(timer){stop();return}
-  const targets=phase==="build"?[[24,36],[25,65],[52,30],[54,70],[70,48]]:phase==="defend"?[[31,30],[31,70],[43,42],[43,58],[58,50]]:[[32,32],[31,68],[55,38],[76,20],[80,80]];
-  let n=0;playBtn.textContent=currentLang()==="en"?"Ⅱ Pause":"Ⅱ توقف";
-  timer=setInterval(()=>{
-   n++;const indices=[1,4,5,6,9];
-   indices.forEach((idx,j)=>{const el=dots[idx];if(!el)return;const x=Number(el.dataset.x),y=Number(el.dataset.y),tx=targets[j][0],ty=targets[j][1],nx=x+(tx-x)*.24,ny=y+(ty-y)*.24;el.style.left=nx+"%";el.style.top=ny+"%";el.dataset.x=nx;el.dataset.y=ny});
-   progress.style.width=Math.min(100,n*10)+"%";
-   if(n>=10)stop();
-  },110);
- }
- document.querySelectorAll("[data-phase]").forEach(b=>b.addEventListener("click",()=>setPhase(b.dataset.phase)));
- playBtn.addEventListener("click",play);
- document.getElementById("tacticalReset").addEventListener("click",()=>{stop();draw();progress.style.width="0%"});
- draw();
-})();
 
 function setLang(next){lang=next;document.documentElement.lang=next;document.documentElement.dir=next==="fa"?"rtl":"ltr";document.querySelectorAll("[data-fa]").forEach(el=>{el.innerHTML=el.dataset[next]});$("#langToggle").textContent=next==="fa"?"EN":"FA"}
 $("#langToggle").addEventListener("click",()=>setLang(lang==="fa"?"en":"fa"));
