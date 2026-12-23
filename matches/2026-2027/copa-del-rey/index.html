@@ -12,6 +12,13 @@
 <title>کوپا دل ری · فصل ۲۰۲۶–۲۰۲۷ | Momento Madrid</title>
 <link rel="icon" type="image/png" href="../../../assets/logo-momento.png">
 <style>
+.archive-nav{display:flex;align-items:center;gap:24px}.archive-nav a{font-size:13px;color:var(--muted)}.archive-nav a:hover{color:var(--accent)}
+.archive-nav .current{color:var(--text)}.archive-nav .home-link{color:var(--text);border:1px solid var(--line);border-radius:99px;padding:7px 13px}
+.floating-theme{position:fixed;top:94px;left:20px;z-index:20;display:flex;gap:8px;align-items:center;padding:10px 15px;border:1px solid var(--accent);border-radius:999px;background:var(--surface);color:var(--text);font:12px Momento,Tahoma,sans-serif;cursor:pointer;box-shadow:0 8px 24px #0005}
+.theme-pop{position:fixed;top:142px;left:20px;z-index:21;width:min(310px,calc(100vw - 40px));padding:16px;border:1px solid var(--line);border-radius:15px;background:var(--surface);box-shadow:0 18px 50px #0008}
+.theme-pop[hidden]{display:none}.theme-pop-title{font-size:13px;margin-bottom:12px}.theme-pop-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.theme-pop-grid button{border:1px solid var(--line);border-radius:9px;padding:9px;background:var(--surface2);color:var(--text);font:12px Momento,Tahoma,sans-serif;cursor:pointer}.theme-pop-grid button:hover{border-color:var(--accent)}
+@media(max-width:680px){.archive-nav{gap:8px}.archive-nav .home-link{font-size:11px}.floating-theme{top:80px;left:12px}.theme-pop{top:126px;left:12px}}
+
 @font-face{font-family:Momento;src:url("../../../assets/Vazirmatn-Variable.woff2") format("woff2");font-weight:100 900;font-display:swap}
 :root{color-scheme:dark;--bg:#101010;--surface:#191919;--surface2:#222;--text:#f4f1e9;--muted:#aaa69b;--gold:#d5ae4d;--line:rgba(255,255,255,.12)}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.9 Momento,Tahoma,sans-serif}
@@ -36,15 +43,34 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-s
 @media(max-width:680px){.grid{grid-template-columns:1fr}nav{height:68px}.brand img{width:38px;height:38px}main{padding-top:28px}.card{min-height:160px}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"کوپا دل ری · فصل ۲۰۲۶–۲۰۲۷","description":"آرشیو دیدارهای رئال مادرید در جام حذفی اسپانیا، همراه با تحلیل‌های فنی و تاکتیکی.","url":"https://momentomadrid.github.io/momento-madrid/matches/2026-2027/copa-del-rey/","inLanguage":"fa-IR","isPartOf":{"@type":"WebSite","name":"Momento Madrid","url":"https://momentomadrid.github.io/momento-madrid/"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://momentomadrid.github.io/momento-madrid/"},{"@type":"ListItem","position":2,"name":"آرشیو مسابقات","item":"https://momentomadrid.github.io/momento-madrid/matches/"},{"@type":"ListItem","position":3,"name":"فصل ۲۰۲۶–۲۰۲۷","item":"https://momentomadrid.github.io/momento-madrid/matches/2026-2027/"},{"@type":"ListItem","position":4,"name":"کوپا دل ری","item":"https://momentomadrid.github.io/momento-madrid/matches/2026-2027/copa-del-rey/"}]}}</script>
+<script>
+(function(){
+const palettes=[["2012","#101010","#1b1a17","#28251e","#f7f3e8","#b9b1a0","#D5B45A","#15130e"],["2014","#111111","#1d1c1b","#292725","#f5f3ef","#aaa49c","#E58A42","#17120d"],["2017","#100e15","#1d1925","#292334","#f6f2fb","#b4aabd","#9b83d0","#130f1b"],["2018","#0d1420","#152238","#20314b","#f1f5fb","#aab8ca","#6f9edb","#08111e"],["2022","#10151e","#192333","#243348","#f4f5f6","#aeb9c7","#e58a47","#1b120b"],["2024","#11110d","#1d1c16","#2a281d","#f7f5eb","#b5b19d","#E7C92F","#17160d"],["2027","#14201b","#1d2c25","#293b32","#f8f3ed","#b6c3b9","#e9a7be","#2b1721"],["momento","#101010","#191919","#222222","#f4f1e9","#aaa69b","#d5ae4d","#111111"]];
+const names=[["2012","طلایی و سفید"],["2014","La Décima"],["2017","بنفش و سفید"],["2018","آبی و سفید"],["2022","Benzema Era"],["2024","زرد، مشکی و سفید"],["2027","فصل جاری"],["momento","مشکی و طلایی"]];
+function setTheme(id){const p=palettes.find(x=>x[0]===id)||palettes.find(x=>x[0]==="2027");const r=document.documentElement;["--bg","--surface","--surface-2","--text","--muted","--accent","--accent-contrast"].forEach((k,i)=>r.style.setProperty(k,p[i+1]));}
+const saved=localStorage.getItem("mm-theme");setTheme(saved||"2027");
+window.mmSetTheme=setTheme;
+window.mmThemeNames=names;
+})();
+</script>
 </head>
 <body>
 <header><div class="container"><nav>
 <a class="brand" href="../../../"><img src="../../../assets/logo-momento.png" alt="Momento Madrid"><span>MOMENTO MADRID</span></a>
-<a class="navlink" href="../../../">بازگشت به صفحه اصلی</a>
+<div class="archive-nav"><a class="home-link" href="../../../">صفحه اصلی</a><a href="../../../matches/">آرشیو مسابقات</a></div>
 </nav></div></header>
 <main class="container">
 <div class="crumb"><a href="https://momentomadrid.github.io/momento-madrid/">خانه</a><span>／</span><a href="https://momentomadrid.github.io/momento-madrid/matches/">آرشیو مسابقات</a><span>／</span><a href="https://momentomadrid.github.io/momento-madrid/matches/2026-2027/">فصل ۲۰۲۶–۲۰۲۷</a><span>／</span><a href="https://momentomadrid.github.io/momento-madrid/matches/2026-2027/copa-del-rey/">کوپا دل ری</a></div>
 <div class="eyebrow">SEASON 2026 / 2027 · COPA DEL REY</div><h1>کوپا دل ری</h1><p class="intro">آرشیو دیدارهای رئال مادرید در جام حذفی اسپانیا، همراه با تحلیل‌های فنی و تاکتیکی.</p><div class="empty"><strong>هنوز مسابقه‌ای به این آرشیو اضافه نشده است.</strong><p>به‌محض انتشار تحلیل‌های Momento Madrid، مسابقات این رقابت با نتیجه، اطلاعات بازی، بهترین بازیکن و تحلیل اختصاصی در همین صفحه نمایش داده می‌شوند.</p></div><a class="back" href="../">← بازگشت به رقابت‌های فصل ۲۰۲۶–۲۰۲۷</a>
 </main>
 <footer><div class="container foot"><span>© 2026 MOMENTO MADRID</span><span>مستقل؛ برای عشق به جزئیات بازی.</span></div></footer>
+<button class="floating-theme" id="archiveThemeBtn" type="button" aria-expanded="false">✦ <span>تغییر تم</span></button>
+<div class="theme-pop" id="archiveThemeMenu" hidden><div class="theme-pop-title">انتخاب تم سایت</div><div class="theme-pop-grid"><button type="button" data-theme="2012">طلایی و سفید</button><button type="button" data-theme="2014">La Décima</button><button type="button" data-theme="2017">بنفش و سفید</button><button type="button" data-theme="2018">آبی و سفید</button><button type="button" data-theme="2022">Benzema Era</button><button type="button" data-theme="2024">زرد، مشکی و سفید</button><button type="button" data-theme="2027">فصل جاری</button><button type="button" data-theme="momento">مشکی و طلایی</button></div></div>
+<script>
+(()=>{const b=document.getElementById("archiveThemeBtn"),m=document.getElementById("archiveThemeMenu");
+b.addEventListener("click",()=>{m.hidden=!m.hidden;b.setAttribute("aria-expanded",String(!m.hidden));});
+m.querySelectorAll("[data-theme]").forEach(x=>x.addEventListener("click",()=>{window.mmSetTheme(x.dataset.theme);localStorage.setItem("mm-theme",x.dataset.theme);m.hidden=true;b.setAttribute("aria-expanded","false");}));
+document.addEventListener("click",e=>{if(!m.contains(e.target)&&!b.contains(e.target)){m.hidden=true;b.setAttribute("aria-expanded","false");}});
+})();
+</script>
 </body></html>
