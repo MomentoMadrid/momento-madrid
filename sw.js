@@ -6,6 +6,8 @@ const CORE_ASSETS = [
   "./assets/logo-momento.png",
   "./assets/app-icon-192.jpg",
   "./assets/app-icon-512.jpg",
+  "./assets/app-icon-192.jpg",
+  "./assets/app-icon-512.jpg",
   "./assets/hero-bernabeu.webp",
   "./assets/Vazirmatn-Variable.woff2"
 ];
