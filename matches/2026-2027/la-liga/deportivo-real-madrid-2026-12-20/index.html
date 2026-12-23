@@ -114,4 +114,7 @@ m.querySelectorAll("[data-theme]").forEach(x=>x.addEventListener("click",()=>{wi
 document.addEventListener("click",e=>{if(!m.contains(e.target)&&!b.contains(e.target)){m.hidden=true;b.setAttribute("aria-expanded","false");}});
 })();
 </script>
+<script>
+(()=>{const btn=document.getElementById("shareMatch"),status=document.getElementById("shareStatus");if(!btn)return;const data={title:document.title,text:"گزارش مسابقه دپورتیوو ۰–۳ رئال مادرید؛ نتیجه، گلزنان، بهترین بازیکن و تحلیل Momento Madrid",url:"https://momentomadrid.github.io/momento-madrid/matches/2026-2027/la-liga/deportivo-real-madrid-2026-12-20/"};btn.addEventListener("click",async()=>{try{if(navigator.share){await navigator.share(data);status.textContent="";}else if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(data.url);status.textContent="لینک صفحه کپی شد؛ می‌توانی آن را در کپشن یا تلگرام قرار بدهی.";}else{const field=document.createElement("textarea");field.value=data.url;field.style.position="fixed";field.style.opacity="0";document.body.appendChild(field);field.select();const ok=document.execCommand("copy");field.remove();status.textContent=ok?"لینک صفحه کپی شد.":"کپی خودکار در این مرورگر در دسترس نیست؛ آدرس صفحه را از نوار مرورگر کپی کن.";}}catch(e){if(e&&e.name!=="AbortError")status.textContent="اشتراک‌گذاری انجام نشد؛ لینک صفحه را از نوار مرورگر کپی کن.";}});})();
+</script>
 </body></html>
