@@ -450,7 +450,7 @@ function chooseTheme(id){
  draw();
 })();
 
-function setLang(next){function setLang(next){lang=next;document.documentElement.lang=next;document.documentElement.dir=next==="fa"?"rtl":"ltr";document.querySelectorAll("[data-fa]").forEach(el=>{el.innerHTML=el.dataset[next]});$("#langToggle").textContent=next==="fa"?"EN":"FA"}
+function setLang(next){lang=next;document.documentElement.lang=next;document.documentElement.dir=next==="fa"?"rtl":"ltr";document.querySelectorAll("[data-fa]").forEach(el=>{el.innerHTML=el.dataset[next]});$("#langToggle").textContent=next==="fa"?"EN":"FA"}
 $("#langToggle").addEventListener("click",()=>setLang(lang==="fa"?"en":"fa"));
 $("#year").textContent=new Date().getFullYear();
 const saved=localStorage.getItem("mm-theme")||"2027";
