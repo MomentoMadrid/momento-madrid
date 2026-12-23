@@ -4,6 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111111">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Momento Madrid">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./assets/pwa-icon.svg">
+  <link rel="apple-touch-icon" href="./assets/logo-momento.png">
   <meta name="description" content="Momento Madrid؛ رسانه‌ای مستقل برای تحلیل تاکتیکی، فنی و روایت لحظات رئال مادرید. فراتر از نتیجه، جزئیات بازی را ببینید.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="Momento Madrid">
@@ -87,7 +94,7 @@
     .brand img{width:46px;height:46px;object-fit:contain;border-radius:8px}
     .navlinks{display:flex;gap:28px;color:var(--muted);font-size:13px}
     .navlinks a:hover,.text-link:hover{color:var(--accent)}
-    .nav-actions{display:flex;align-items:center;gap:9px}.archive-nav-btn{display:inline-flex;align-items:center;border:1px solid var(--accent);border-radius:999px;padding:8px 13px;color:var(--text);font-size:12px;white-space:nowrap;transition:.2s}.archive-nav-btn:hover{background:var(--accent);color:var(--accent-contrast)}
+    .nav-actions{display:flex;align-items:center;gap:9px}.install-app-btn{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--accent);border-radius:999px;padding:8px 13px;background:var(--accent);color:var(--accent-contrast);font-size:12px;font-weight:800;white-space:nowrap;cursor:pointer;transition:transform .2s,filter .2s}.install-app-btn:hover{transform:translateY(-2px);filter:brightness(1.06)}.install-app-btn svg{width:15px;height:15px}.archive-nav-btn{display:inline-flex;align-items:center;border:1px solid var(--accent);border-radius:999px;padding:8px 13px;color:var(--text);font-size:12px;white-space:nowrap;transition:.2s}.archive-nav-btn:hover{background:var(--accent);color:var(--accent-contrast)}
     .icon-btn{border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:999px;padding:9px 13px;font-size:12px}
     .icon-btn:hover{border-color:var(--accent)}
     .hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(340px,.92fr);gap:22px;padding:34px 0 52px;min-height:620px}
@@ -237,6 +244,7 @@
       <a href="#about" data-fa="درباره ما" data-en="About">درباره ما</a>
     </nav>
     <div class="nav-actions">
+      <button class="install-app-btn" id="installAppBtn" type="button" aria-label="نصب اپلیکیشن مومنتو مادرید"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 17v3h14v-3"/></svg><span>نصب اپلیکیشن</span></button>
       <a class="archive-nav-btn" href="matches/" data-fa="آرشیو مسابقات" data-en="Match Archive">آرشیو مسابقات</a>
     </div>
   </div>
@@ -402,6 +410,46 @@ if(saved){
 }else{
  document.body.classList.add("gateway-open");
  $("#themeGateway").style.display="flex";
+}
+// Progressive Web App: install prompt and offline support
+let deferredInstallPrompt = null;
+const installAppBtn = $("#installAppBtn");
+const isIosDevice = /iphone|ipad|ipod/i.test(navigator.userAgent);
+const isStandalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
+if (isStandalone) {
+  installAppBtn.style.display = "none";
+}
+window.addEventListener("beforeinstallprompt", event => {
+  event.preventDefault();
+  deferredInstallPrompt = event;
+  installAppBtn.style.display = "inline-flex";
+});
+window.addEventListener("appinstalled", () => {
+  deferredInstallPrompt = null;
+  installAppBtn.style.display = "none";
+  $("#toast").textContent = "Momento Madrid با موفقیت نصب شد.";
+  $("#toast").classList.add("show");
+  window.setTimeout(() => $("#toast").classList.remove("show"), 2800);
+});
+installAppBtn.addEventListener("click", async () => {
+  if (isStandalone) return;
+  if (deferredInstallPrompt) {
+    deferredInstallPrompt.prompt();
+    await deferredInstallPrompt.userChoice;
+    deferredInstallPrompt = null;
+    return;
+  }
+  const message = isIosDevice
+    ? "برای نصب Momento Madrid، در Safari روی دکمه Share بزن و گزینه Add to Home Screen را انتخاب کن."
+    : "برای نصب Momento Madrid، منوی مرورگر را باز کن و گزینه Install app یا Add to Home screen را انتخاب کن.";
+  window.alert(message);
+});
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js").catch(error => {
+      console.error("Momento PWA service worker registration failed:", error);
+    });
+  });
 }
 </script>
 </body>
