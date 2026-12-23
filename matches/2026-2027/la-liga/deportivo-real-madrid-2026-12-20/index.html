@@ -54,7 +54,7 @@ h1{font-size:clamp(26px,4vw,42px);line-height:1.4;margin:8px 0 6px;font-weight:8
 .panel h3{margin:0 0 10px;font-size:14px}.goal{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}.goal:last-child{border:0}.minute{color:var(--accent);direction:ltr;font-variant-numeric:tabular-nums}
 .mvp{display:flex;align-items:center;gap:16px;border:1px solid color-mix(in srgb,var(--accent) 45%,transparent);border-radius:15px;padding:18px;background:color-mix(in srgb,var(--accent) 6%,var(--surface))}
 .mvp-mark{width:54px;height:54px;display:grid;place-items:center;border-radius:50%;background:var(--surface2);color:var(--accent);font-size:24px;flex-shrink:0}
-.mvp strong{display:block;font-size:16px}.mvp small{color:var(--muted);font-size:11px}.rating{margin-right:auto;color:var(--accent);font-size:19px;font-weight:850;direction:ltr}
+.mvp strong{display:block;font-size:16px}.mvp small{display:block;color:var(--muted);font-size:11px}.mvp .mvp-stats{margin-top:5px;color:var(--accent);font-weight:800}.goal small{color:var(--muted);font-size:11px}.rating{margin-right:auto;color:var(--accent);font-size:19px;font-weight:850;direction:ltr}
 .analysis{border:1px dashed color-mix(in srgb,var(--accent) 48%,transparent);border-radius:16px;padding:clamp(22px,4vw,34px);background:color-mix(in srgb,var(--accent) 3%,transparent);min-height:180px}
 .analysis .placeholder{color:var(--muted);font-size:13px;margin:8px 0 0}
 .analysis-tag{display:inline-block;color:var(--accent);font-size:10px;letter-spacing:1.8px;font-weight:800}
@@ -103,14 +103,14 @@ window.mmThemeNames=names;
 <div class="panel"><h3>دپورتیوو لاکرونیا</h3><div class="goal"><span>بدون گل</span><span class="minute">—</span></div></div>
 <div class="panel"><h3>رئال مادرید</h3>
 <div class="goal"><span>کیلیان امباپه <small>(پنالتی)</small></span><span class="minute">20′</span></div>
-<div class="goal"><span>کیلیان امباپه</span><span class="minute">65′</span></div>
-<div class="goal"><span>جود بلینگام</span><span class="minute">78′</span></div>
+<div class="goal"><span>کیلیان امباپه <small>— پاس گل: آردا گولر</small></span><span class="minute">65′</span></div>
+<div class="goal"><span>جود بلینگام <small>— پاس گل: کیلیان امباپه</small></span><span class="minute">78′</span></div>
 </div>
 </div>
 </section>
 <section class="section">
 <h2 class="section-title">بهترین بازیکن مسابقه</h2>
-<div class="mvp"><div class="mvp-mark">🏅</div><div><strong>کیلیان امباپه</strong><small>انتخاب‌شده بر اساس بالاترین امتیاز بازیکنان مسابقه در FotMob</small></div></div>
+<div class="mvp"><div class="mvp-mark">🏅</div><div><strong>کیلیان امباپه</strong><small>انتخاب‌شده بر اساس بالاترین امتیاز بازیکنان مسابقه در FotMob</small><small class="mvp-stats">۲ گل · ۱ پاس گل</small></div></div>
 </section>
 <section class="section" id="analysis">
 <h2 class="section-title">تحلیل Momento Madrid</h2>
