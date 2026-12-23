@@ -20,7 +20,7 @@
 @media(max-width:680px){.archive-nav{gap:8px}.archive-nav .home-link{font-size:11px}.floating-theme{top:80px;left:12px}.theme-pop{top:126px;left:12px}}
 
 @font-face{font-family:Momento;src:url("../../assets/Vazirmatn-Variable.woff2") format("woff2");font-weight:100 900;font-display:swap}
-:root{color-scheme:dark;--bg:#101010;--surface:#191919;--surface2:#222;--text:#f4f1e9;--muted:#aaa69b;--gold:#d5ae4d;--line:rgba(255,255,255,.12)}
+:root{color-scheme:dark;--bg:#101010;--surface:#191919;--surface2:#222;--text:#f4f1e9;--muted:#aaa69b;--gold:var(--accent);--line:rgba(255,255,255,.12)}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.9 Momento,Tahoma,sans-serif}
 a{color:inherit;text-decoration:none}.container{width:min(1120px,calc(100% - 40px));margin:auto}
 header{position:sticky;top:0;z-index:5;background:rgba(16,16,16,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
@@ -36,7 +36,7 @@ h1{font-size:clamp(30px,5vw,54px);line-height:1.35;margin:10px 0 12px;font-weigh
 .card:hover{border-color:var(--gold);transform:translateY(-3px)}.card small{color:var(--gold);font-size:10px;letter-spacing:2px;font-weight:800}
 .card h2{font-size:22px;margin:12px 0 5px}.card p{color:var(--muted);font-size:13px;margin:0;max-width:560px}
 .arrow{position:absolute;left:22px;bottom:20px;color:var(--gold);font-size:22px}
-.empty{border:1px dashed rgba(213,174,77,.38);border-radius:16px;padding:32px;background:rgba(213,174,77,.035);max-width:760px}
+.empty{border:1px dashed color-mix(in srgb,var(--accent) 38%,transparent);border-radius:16px;padding:32px;background:color-mix(in srgb,var(--accent) 3.5%,transparent);max-width:760px}
 .empty strong{display:block;font-size:17px;margin-bottom:7px}.empty p{color:var(--muted);margin:0;font-size:14px}
 .back{display:inline-flex;margin-top:26px;padding:9px 16px;border:1px solid var(--line);border-radius:99px;color:var(--muted);font-size:13px}.back:hover{border-color:var(--gold);color:var(--gold)}
 footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
