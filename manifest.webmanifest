@@ -17,9 +17,9 @@
   "theme_color": "#111111",
   "icons": [
     {
-      "src": "./assets/pwa-icon.svg",
+      "src": "./assets/logo-momento.png",
       "sizes": "any",
-      "type": "image/svg+xml",
+      "type": "image/png",
       "purpose": "any"
     }
   ],
