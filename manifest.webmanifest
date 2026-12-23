@@ -17,20 +17,8 @@
   "theme_color": "#111111",
   "icons": [
     {
-      "src": "./assets/app-icon-192.jpg",
-      "sizes": "192x192",
-      "type": "image/jpeg",
-      "purpose": "any"
-    },
-    {
-      "src": "./assets/app-icon-512.jpg",
-      "sizes": "512x512",
-      "type": "image/jpeg",
-      "purpose": "any"
-    },
-    {
       "src": "./assets/logo-momento.png",
-      "sizes": "1024x1024",
+      "sizes": "any",
       "type": "image/png",
       "purpose": "any"
     }
@@ -38,6 +26,5 @@
   "categories": [
     "sports",
     "entertainment"
-  ],
-  "prefer_related_applications": false
+  ]
 }
