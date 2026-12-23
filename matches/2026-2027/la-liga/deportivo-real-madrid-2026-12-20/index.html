@@ -29,11 +29,11 @@ h1{font-size:clamp(26px,4vw,42px);line-height:1.4;margin:8px 0 6px;font-weight:8
 .subline{color:var(--muted);font-size:13px;margin:0 0 25px}
 .scorecard{border:1px solid var(--line);border-radius:20px;background:linear-gradient(135deg,var(--surface2),var(--surface));padding:clamp(20px,4vw,38px);text-align:center;overflow:hidden}
 .competition{font-size:11px;color:var(--muted);letter-spacing:1.4px}
-.scoreline{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:18px;margin:24px auto;max-width:760px}
-.team{display:flex;flex-direction:column;align-items:center;gap:9px;font-weight:750;font-size:clamp(14px,2.4vw,20px)}
+.scoreline{direction:ltr;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:18px;margin:24px auto;max-width:760px}
+.team{direction:rtl;display:flex;flex-direction:column;align-items:center;gap:9px;font-weight:750;font-size:clamp(14px,2.4vw,20px)}
 .team img{width:64px;height:64px;object-fit:contain}
 .score{font-size:clamp(36px,7vw,62px);font-weight:900;letter-spacing:3px;direction:ltr;white-space:nowrap}
-.result{font-size:11px;color:var(--accent);font-weight:800;letter-spacing:1.5px}
+.result{font-size:11px;color:var(--accent);font-weight:800;letter-spacing:1.5px}\n.share-row{display:flex;justify-content:center;margin-top:20px}\n.share-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid var(--accent);border-radius:999px;padding:10px 18px;background:color-mix(in srgb,var(--accent) 10%,var(--surface));color:var(--text);font:700 12px Momento,Tahoma,sans-serif;cursor:pointer;transition:.2s}\n.share-btn:hover{background:var(--accent);color:var(--accent-contrast)}\n.share-status{min-height:22px;text-align:center;color:var(--muted);font-size:11px;margin-top:7px}
 .meta{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin-top:22px}
 .meta span{padding:6px 12px;border:1px solid var(--line);border-radius:99px;color:var(--muted);font-size:11px}
 .section{margin-top:30px}.section-title{display:flex;align-items:center;gap:12px;margin:0 0 15px;font-size:19px}.section-title:after{content:"";height:1px;background:var(--line);flex:1}
@@ -78,11 +78,11 @@ window.mmThemeNames=names;
 <section class="scorecard" aria-label="نتیجه مسابقه">
 <div class="competition">LALIGA EA SPORTS · 2026 / 2027</div>
 <div class="scoreline">
-<div class="team"><img src="https://crests.football-data.org/560.svg" alt=""><span>دپورتیوو لاکرونیا</span></div>
+<div class="team"><img src="https://scdn.ovixia.app/images/scn1tr4b/production/ba91e4bcd6a93de461e1156c466329506756426c-1280x1281.png?auto=format&w=800" alt="نشان رسمی دپورتیوو دِ آ کورونیا"><span>دپورتیوو لاکرونیا</span></div>
 <div><div class="score">0 – 3</div><div class="result">پایان مسابقه</div></div>
 <div class="team"><img src="https://crests.football-data.org/86.svg" alt=""><span>رئال مادرید</span></div>
 </div>
-<div class="meta"><span>هفته هفدهم لالیگا</span><span>۲۰ دسامبر ۲۰۲۶</span><span>ریازور · اسپانیا</span></div>
+<div class="meta"><span>هفته هفدهم لالیگا</span><span>۲۰ دسامبر ۲۰۲۶</span><span>ریازور · اسپانیا</span></div>\n<div class="share-row"><button class="share-btn" id="shareMatch" type="button" aria-label="اشتراک‌گذاری لینک صفحه مسابقه">↗ <span>اشتراک‌گذاری صفحه مسابقه</span></button></div><div class="share-status" id="shareStatus" role="status" aria-live="polite"></div>
 </section>
 <section class="section">
 <h2 class="section-title">گلزنان</h2>
@@ -97,7 +97,7 @@ window.mmThemeNames=names;
 </section>
 <section class="section">
 <h2 class="section-title">بهترین بازیکن مسابقه</h2>
-<div class="mvp"><div class="mvp-mark">—</div><div><strong>جایزه رسمی بهترین بازیکن اعلام نشده</strong><small>در منابع رسمی مسابقه، برنده‌ای برای عنوان Player of the Match پیدا نشد؛ بنابراین انتخاب غیررسمی جایگزین آن نشده است.</small></div></div>
+<div class="mvp"><div class="mvp-mark">🏅</div><div><strong>کیلیان امباپه</strong><small>انتخاب‌شده بر اساس بالاترین امتیاز بازیکنان مسابقه در FotMob</small></div></div>
 </section>
 <section class="section" id="analysis">
 <h2 class="section-title">تحلیل Momento Madrid</h2>
