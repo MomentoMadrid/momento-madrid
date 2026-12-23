@@ -20,7 +20,7 @@
 @media(max-width:680px){.archive-nav{gap:8px}.archive-nav .home-link{font-size:11px}.floating-theme{top:80px;left:12px}.theme-pop{top:126px;left:12px}}
 
 @font-face{font-family:Momento;src:url("../assets/Vazirmatn-Variable.woff2") format("woff2");font-weight:100 900;font-display:swap}
-:root{color-scheme:dark;--bg:#101010;--surface:#191919;--surface2:#222;--text:#f4f1e9;--muted:#aaa69b;--gold:var(--accent);--line:rgba(255,255,255,.12)}
+:root{color-scheme:dark;--bg:#101010;--surface:#191919;--surface2:var(--surface-2);--text:#f4f1e9;--muted:#aaa69b;--gold:var(--accent);--line:rgba(255,255,255,.12)}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.9 Momento,Tahoma,sans-serif}
 a{color:inherit;text-decoration:none}.container{width:min(1120px,calc(100% - 40px));margin:auto}
 header{position:sticky;top:0;z-index:5;background:rgba(16,16,16,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
@@ -47,7 +47,7 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-s
 (function(){
 const palettes=[["2012","#101010","#1b1a17","#28251e","#f7f3e8","#b9b1a0","#D5B45A","#15130e"],["2014","#111111","#1d1c1b","#292725","#f5f3ef","#aaa49c","#E58A42","#17120d"],["2017","#100e15","#1d1925","#292334","#f6f2fb","#b4aabd","#9b83d0","#130f1b"],["2018","#0d1420","#152238","#20314b","#f1f5fb","#aab8ca","#6f9edb","#08111e"],["2022","#10151e","#192333","#243348","#f4f5f6","#aeb9c7","#e58a47","#1b120b"],["2024","#11110d","#1d1c16","#2a281d","#f7f5eb","#b5b19d","#E7C92F","#17160d"],["2027","#14201b","#1d2c25","#293b32","#f8f3ed","#b6c3b9","#e9a7be","#2b1721"],["momento","#101010","#191919","#222222","#f4f1e9","#aaa69b","#d5ae4d","#111111"]];
 const names=[["2012","طلایی و سفید"],["2014","La Décima"],["2017","بنفش و سفید"],["2018","آبی و سفید"],["2022","Benzema Era"],["2024","زرد، مشکی و سفید"],["2027","فصل جاری"],["momento","مشکی و طلایی"]];
-function setTheme(id){const p=palettes.find(x=>x[0]===id)||palettes.find(x=>x[0]==="2027");const r=document.documentElement;["--bg","--surface","--surface-2","--text","--muted","--accent","--accent-contrast"].forEach((k,i)=>r.style.setProperty(k,p[i+1]));}
+function setTheme(id){const p=palettes.find(x=>x[0]===id)||palettes.find(x=>x[0]==="2027");const r=document.documentElement;["--bg","--surface","--surface-2","--text","--muted","--accent","--accent-contrast"].forEach((k,i)=>r.style.setProperty(k,p[i+1]));r.style.setProperty("--surface2",p[2]);}
 const saved=localStorage.getItem("mm-theme");setTheme(saved||"2027");
 window.mmSetTheme=setTheme;
 window.mmThemeNames=names;
