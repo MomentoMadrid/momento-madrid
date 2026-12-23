@@ -17,8 +17,8 @@
   "theme_color": "#111111",
   "icons": [
     {
-      "src": "./assets/logo-momento.png",
-      "sizes": "any",
+      "src": "./assets/logo-momento.png?v=3",
+      "sizes": "1024x1024",
       "type": "image/png",
       "purpose": "any"
     }
