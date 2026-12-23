@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://momentomadrid.github.io/momento-madrid/sitemap.xml
