@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Momento Madrid — فراتر از نتیجه؛ تحلیل عمیق فوتبال رئال مادرید.">
+  <title>Momento Madrid — Beyond the Game</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+    :root{--bg:#101010;--panel:#181818;--panel2:#202020;--line:#303030;--text:#f4f1e9;--muted:#a5a29b;--gold:#c8a96b;--gold2:#e1c58c;--max:1180px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:"Vazirmatn","DM Sans",sans-serif;line-height:1.75}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+    .wrap{width:min(var(--max),calc(100% - 44px));margin:auto}.topline{height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+    header{position:sticky;top:0;z-index:20;background:rgba(16,16,16,.91);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.07)}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;min-width:max-content}
+    .monogram{width:42px;height:42px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font:700 14px "DM Sans";letter-spacing:-1px;transform:rotate(45deg)}.monogram span{transform:rotate(-45deg)}
+    .brandname{font:700 15px "DM Sans";letter-spacing:2.1px}.tagline{font:10px "DM Sans";letter-spacing:2.2px;color:var(--muted);margin-top:1px}
+    .links{display:flex;align-items:center;gap:27px;color:#c9c6bf;font-size:13px}.links a{transition:.2s}.links a:hover,.links a.active{color:var(--gold2)}
+    .nav-actions{display:flex;gap:10px;align-items:center}.lang,.menu-btn{border:1px solid var(--line);background:transparent;color:var(--text);padding:8px 13px;border-radius:2px;font:600 11px "DM Sans";letter-spacing:1px}.lang:hover,.menu-btn:hover{border-color:var(--gold);color:var(--gold2)}.menu-btn{display:none}
+    .hero{padding:72px 0 56px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;inset:0 40% 0 0;background:radial-gradient(ellipse at 70% 40%,rgba(200,169,107,.13),transparent 65%);pointer-events:none}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center;position:relative}.eyebrow{display:flex;align-items:center;gap:12px;color:var(--gold);font:600 10px "DM Sans";letter-spacing:2.5px;text-transform:uppercase}.eyebrow:before{content:"";width:34px;height:1px;background:var(--gold)}
+    h1{font-size:clamp(42px,6vw,76px);line-height:1.16;letter-spacing:-2px;margin:22px 0 18px;font-weight:800}.hero h1 em{font-style:normal;color:var(--gold2)}.hero-copy{max-width:510px;color:#b8b4ac;font-size:15px;line-height:2.1}.hero-buttons{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:13px 20px;font-size:12px;font-weight:700;border:1px solid var(--gold);background:var(--gold);color:#171512;transition:.2s}.btn:hover{background:var(--gold2);border-color:var(--gold2);transform:translateY(-2px)}.btn.ghost{background:transparent;color:var(--text);border-color:#4a463e}.btn.ghost:hover{border-color:var(--gold);color:var(--gold2)}
+    .hero-art{min-height:390px;position:relative;border:1px solid #39342a;background:linear-gradient(135deg,#24221e,#111 58%,#29251d);overflow:hidden;display:flex;align-items:center;justify-content:center}
+    .hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid rgba(200,169,107,.3);border-radius:50%;width:310px;height:310px}.hero-art:after{width:210px;height:210px}
+    .pitch{position:absolute;width:78%;height:62%;border:1px solid rgba(200,169,107,.5);opacity:.7}.pitch:before{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:1px solid rgba(200,169,107,.5)}.pitch:after{content:"";position:absolute;width:28%;height:45%;border:1px solid rgba(200,169,107,.5);left:0;top:27%}
+    .pitch-center{position:absolute;width:90px;height:90px;border:1px solid rgba(200,169,107,.5);border-radius:50%}.hero-mark{z-index:2;text-align:center;background:rgba(16,16,16,.72);padding:22px 28px;border:1px solid rgba(200,169,107,.55);backdrop-filter:blur(8px)}.hero-mark strong{font:800 clamp(25px,4vw,42px) "DM Sans";letter-spacing:4px;display:block}.hero-mark small{font:10px "DM Sans";letter-spacing:4px;color:var(--gold);display:block;margin-top:8px}
+    .art-caption{position:absolute;bottom:18px;left:20px;color:#a49a85;font:10px "DM Sans";letter-spacing:2px}
+    .ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;color:var(--muted);font:10px "DM Sans";letter-spacing:2px}.ticker .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.ticker b{color:var(--gold);font-weight:600}
+    section{padding:66px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}.kicker{color:var(--gold);font:600 10px "DM Sans";letter-spacing:2.4px;text-transform:uppercase}.section-head h2{font-size:30px;margin:7px 0 0;line-height:1.3}.section-head p{margin:0;color:var(--muted);font-size:12px}
+    .featured{display:grid;grid-template-columns:1.1fr .9fr;border:1px solid var(--line);background:var(--panel);min-height:330px}.feature-visual{position:relative;min-height:300px;background:linear-gradient(145deg,rgba(200,169,107,.17),transparent 45%),repeating-linear-gradient(90deg,#20221e 0 1px,#171916 1px 48px);display:grid;place-items:center;overflow:hidden}.feature-visual:before{content:"";position:absolute;width:230px;height:230px;border:1px solid rgba(200,169,107,.5);border-radius:50%}.feature-visual:after{content:"";position:absolute;width:1px;height:100%;background:rgba(200,169,107,.25)}.feature-visual .big-number{font:800 110px "DM Sans";color:rgba(225,197,140,.18);z-index:1}.feature-visual .stamp{position:absolute;z-index:2;border:1px solid var(--gold);padding:8px 14px;color:var(--gold2);font:10px "DM Sans";letter-spacing:2px;background:#111b}
+    .feature-copy{padding:35px;display:flex;flex-direction:column;justify-content:center}.meta{display:flex;gap:12px;align-items:center;color:var(--gold);font-size:10px}.meta span+span:before{content:"•";margin-inline-end:12px;color:#666}.feature-copy h3{font-size:25px;line-height:1.55;margin:17px 0 10px}.feature-copy p{color:var(--muted);font-size:13px;line-height:2}.read-link{margin-top:15px;color:var(--gold2);font-size:12px;font-weight:700;display:inline-flex;gap:12px;align-items:center}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{border:1px solid var(--line);background:var(--panel);transition:.25s;cursor:pointer}.card:hover{transform:translateY(-4px);border-color:#756344}.card-art{height:155px;position:relative;overflow:hidden;background:linear-gradient(135deg,#25231e,#141414)}.card-art:before{content:"";position:absolute;inset:22px;border:1px solid rgba(200,169,107,.35)}.card-art:after{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:1px solid rgba(200,169,107,.28)}.card-art .art-word{position:absolute;inset:0;display:grid;place-items:center;font:700 42px "DM Sans";letter-spacing:3px;color:rgba(225,197,140,.28)}.card-body{padding:20px}.card-body h3{font-size:17px;line-height:1.7;margin:12px 0 8px}.card-body p{color:var(--muted);font-size:12px;line-height:1.9;margin:0}.card-foot{display:flex;justify-content:space-between;border-top:1px solid var(--line);margin-top:18px;padding-top:12px;color:#8f8b82;font-size:10px}
+    .manifesto{background:#171612;border-block:1px solid #393329}.manifesto-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:center}.manifesto h2{font-size:34px;line-height:1.45;margin:10px 0}.manifesto h2 span{color:var(--gold2)}.manifesto p{color:#aaa59a;font-size:14px;line-height:2.2;margin:0}.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:25px}.principle{border-top:1px solid #5b4b31;padding-top:12px}.principle b{display:block;color:var(--gold2);font:700 12px "DM Sans";letter-spacing:1px}.principle span{display:block;color:#9e998f;font-size:11px;margin-top:5px}
+    .newsletter{display:flex;justify-content:space-between;align-items:center;gap:24px;border:1px solid var(--line);padding:27px 30px;background:var(--panel)}.newsletter h3{margin:0;font-size:19px}.newsletter p{margin:5px 0 0;color:var(--muted);font-size:12px}.newsletter-form{display:flex;gap:8px;min-width:min(390px,100%)}.newsletter input{min-width:0;flex:1;background:#101010;border:1px solid #393939;color:var(--text);padding:12px 14px;font:12px inherit;outline:none}.newsletter input:focus{border-color:var(--gold)}
+    footer{border-top:1px solid var(--line);padding:34px 0 24px;color:var(--muted)}.footer-top{display:flex;justify-content:space-between;gap:25px;align-items:center}.footer-note{font-size:11px;max-width:430px}.footer-bottom{border-top:1px solid var(--line);margin-top:26px;padding-top:17px;display:flex;justify-content:space-between;gap:15px;font:10px "DM Sans";letter-spacing:1px}
+    .article-overlay{position:fixed;inset:0;background:rgba(0,0,0,.78);z-index:40;display:none;align-items:center;justify-content:center;padding:20px}.article-overlay.open{display:flex}.article-modal{width:min(760px,100%);max-height:90vh;overflow:auto;background:#171717;border:1px solid #5c4d34;padding:34px;position:relative}.close{position:absolute;top:15px;inset-inline-end:15px;background:none;border:1px solid var(--line);color:var(--text);width:34px;height:34px}.article-modal h2{font-size:27px;line-height:1.6;margin:18px 0}.article-modal p,.article-modal li{color:#bbb6ac;font-size:14px;line-height:2.2}.article-modal h4{color:var(--gold2);margin:25px 0 5px}
+    .toast{position:fixed;bottom:20px;left:20px;z-index:60;background:#28251e;border:1px solid var(--gold);color:var(--text);padding:12px 18px;font-size:12px;opacity:0;transform:translateY(12px);transition:.25s;pointer-events:none}.toast.show{opacity:1;transform:translateY(0)}
+    [dir="ltr"] body{font-family:"DM Sans","Vazirmatn",sans-serif}[dir="ltr"] .hero h1{letter-spacing:-2px}[dir="ltr"] .hero-copy,[dir="ltr"] .feature-copy p,[dir="ltr"] .card-body p,[dir="ltr"] .manifesto p{line-height:1.9}[dir="ltr"] .eyebrow:before{display:none}[dir="ltr"] .eyebrow:after{content:"";width:34px;height:1px;background:var(--gold)}
+    @media(max-width:850px){.links{gap:14px}.hero-grid{gap:25px}.hero-art{min-height:320px}.featured{grid-template-columns:1fr}.feature-visual{min-height:230px}.manifesto-grid{grid-template-columns:1fr;gap:20px}.newsletter{align-items:flex-start;flex-direction:column}.newsletter-form{width:100%}}
+    @media(max-width:650px){.wrap{width:min(var(--max),calc(100% - 30px))}.nav{height:70px}.links{display:none;position:absolute;top:70px;left:0;right:0;background:#141414;padding:18px 22px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch}.links.open{display:flex}.links a{padding:7px 0}.menu-btn{display:block}.brandname{font-size:13px}.hero{padding:48px 0 35px}.hero-grid{grid-template-columns:1fr}.hero-art{min-height:260px;grid-row:1}.hero h1{font-size:46px;margin-top:15px}.hero-copy{font-size:13px}.ticker .wrap{justify-content:center}.ticker span:last-child{display:none}section{padding:48px 0}.section-head{align-items:flex-start;flex-direction:column}.section-head h2{font-size:25px}.cards{grid-template-columns:1fr}.card-art{height:175px}.feature-copy{padding:24px}.feature-copy h3{font-size:21px}.principles{grid-template-columns:1fr}.footer-top,.footer-bottom{align-items:flex-start;flex-direction:column}.article-modal{padding:27px 20px}.article-modal h2{font-size:22px}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Momento Madrid home">
+        <div class="monogram"><span>MM</span></div>
+        <div><div class="brandname">MOMENTO MADRID</div><div class="tagline">BEYOND THE GAME</div></div>
+      </a>
+      <nav class="links" id="navLinks">
+        <a class="active" href="#home" data-i18n="navHome">خانه</a>
+        <a href="#analysis" data-i18n="navAnalysis">تحلیل‌ها</a>
+        <a href="#tactical" data-i18n="navTactical">بینش تاکتیکی</a>
+        <a href="#about" data-i18n="navAbout">درباره ما</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang" id="langBtn" aria-label="Change language">EN</button>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow" data-i18n="heroEyebrow">رسانه تحلیلی رئال مادرید</div>
+          <h1 data-i18n="heroTitle">بازی را<br><em>عمیق‌تر</em> ببین.</h1>
+          <p class="hero-copy" data-i18n="heroCopy">اینجا فقط درباره نتیجه حرف نمی‌زنیم. ساختارها، تصمیم‌ها و جزئیاتی را بررسی می‌کنیم که سرنوشت بازی را می‌سازند.</p>
+          <div class="hero-buttons">
+            <a class="btn" href="#analysis"><span data-i18n="heroCta">مطالعه تحلیل‌ها</span><span>↗</span></a>
+            <a class="btn ghost" href="#about" data-i18n="heroSecondary">داستان مومنتو</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Abstract football pitch illustration">
+          <div class="pitch"></div><div class="pitch-center"></div>
+          <div class="hero-mark"><strong>MOMENTO</strong><small>MADRID · EST. 2026</small></div>
+          <div class="art-caption">TACTICS · DETAILS · CONTEXT</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker"><div class="wrap"><span><b>01</b> &nbsp; ANALYSIS OVER REACTION</span><span><b>02</b> &nbsp; DETAILS OVER NOISE</span><span><b>03</b> &nbsp; MADRID, ALWAYS</span></div></div>
+
+    <section id="analysis">
+      <div class="wrap">
+        <div class="section-head"><div><div class="kicker" data-i18n="featuredKicker">THE FEATURED STORY</div><h2 data-i18n="featuredTitle">تحلیل منتخب</h2></div><p data-i18n="featuredSub">روایت تاکتیکی فراتر از نود دقیقه</p></div>
+        <article class="featured">
+          <div class="feature-visual"><div class="big-number">4—3—3</div><div class="stamp">TACTICAL FILE / 001</div></div>
+          <div class="feature-copy">
+            <div class="meta"><span data-i18n="featureCategory">تحلیل تاکتیکی</span><span>6 MIN READ</span><span>2026</span></div>
+            <h3 data-i18n="featureTitle">چگونه رئال مادرید عرض سمت راست را مقابل ویارئال بازیابی کرد؟</h3>
+            <p data-i18n="featureDesc">بررسی تغییر جایگاه والورده و آردا گولر، باز شدن کانال راست و تأثیر این جابه‌جایی بر ساختار هجومی رئال مادرید.</p>
+            <a class="read-link" href="#" data-article="villarreal"><span data-i18n="readAnalysis">خواندن تحلیل</span><span>↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="tactical" style="padding-top:10px">
+      <div class="wrap">
+        <div class="section-head"><div><div class="kicker" data-i18n="latestKicker">FROM THE NOTEBOOK</div><h2 data-i18n="latestTitle">از دفتر تحلیل</h2></div><p data-i18n="latestSub">ایده‌ها و پرونده‌های تاکتیکی</p></div>
+        <div class="cards">
+          <article class="card" data-article="rightside">
+            <div class="card-art"><div class="art-word">WIDTH</div></div>
+            <div class="card-body"><div class="meta"><span data-i18n="tagTactical">بینش تاکتیکی</span><span>04 MIN</span></div><h3 data-i18n="card1Title">عرض در فوتبال مدرن؛ چرا فاصله‌ها اهمیت دارند؟</h3><p data-i18n="card1Desc">نگاهی به نقش وینگرها، فول‌بک‌ها و اشغال هوشمندانه کانال‌های کناری.</p><div class="card-foot"><span data-i18n="readMore">مطالعه بیشتر</span><span>↗</span></div></div>
+          </article>
+          <article class="card" data-article="press">
+            <div class="card-art"><div class="art-word">PRESS</div></div>
+            <div class="card-body"><div class="meta"><span data-i18n="tagConcept">مفاهیم فوتبال</span><span>05 MIN</span></div><h3 data-i18n="card2Title">پرس از جلو؛ ساختار مهم‌تر از شدت</h3><p data-i18n="card2Desc">چطور زاویه پرس و پوشش پاس‌ها، حریف را به منطقه دلخواه هدایت می‌کند؟</p><div class="card-foot"><span data-i18n="readMore">مطالعه بیشتر</span><span>↗</span></div></div>
+          </article>
+          <article class="card" data-article="midfield">
+            <div class="card-art"><div class="art-word">MIDFIELD</div></div>
+            <div class="card-body"><div class="meta"><span data-i18n="tagAnalysis">تحلیل</span><span>07 MIN</span></div><h3 data-i18n="card3Title">هافبک شماره ۶ و ۸؛ تفاوت در نقش، نه فقط شماره</h3><p data-i18n="card3Desc">بررسی ارتفاع استقرار، زاویه دریافت و ارتباط هافبک‌ها در ساخت بازی.</p><div class="card-foot"><span data-i18n="readMore">مطالعه بیشتر</span><span>↗</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="manifesto" id="about">
+      <div class="wrap manifesto-grid">
+        <div><div class="kicker" data-i18n="aboutKicker">OUR POINT OF VIEW</div><h2 data-i18n="aboutTitle">فوتبال فقط<br><span>اتفاقات بازی نیست.</span></h2></div>
+        <div><p data-i18n="aboutCopy">Momento Madrid یک رسانه مستقل برای نگاه دقیق‌تر به رئال مادرید است. ما به جای واکنش‌های عجولانه، سراغ چرایی اتفاقات می‌رویم؛ از ساختار تیمی و تصمیم‌های مربی تا جزئیات فنی بازیکنان. هدف ما ساده است: کمک کنیم بازی را بهتر ببینیم.</p>
+          <div class="principles"><div class="principle"><b>01 / CLARITY</b><span data-i18n="principle1">شفافیت در تحلیل</span></div><div class="principle"><b>02 / DETAIL</b><span data-i18n="principle2">توجه به جزئیات</span></div><div class="principle"><b>03 / INDEPENDENCE</b><span data-i18n="principle3">نگاه مستقل</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="newsletter"><div><h3 data-i18n="newsletterTitle">در جریان تحلیل‌های تازه باش.</h3><p data-i18n="newsletterDesc">این بخش در نسخه بعدی به عضویت ایمیلی متصل می‌شود.</p></div><form class="newsletter-form" id="newsletterForm"><input type="email" required placeholder="Email address" aria-label="Email address"><button class="btn" type="submit" data-i18n="newsletterButton">به‌زودی</button></form></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap">
+    <div class="footer-top"><a class="brand" href="#home"><div class="monogram"><span>MM</span></div><div><div class="brandname">MOMENTO MADRID</div><div class="tagline">BEYOND THE GAME</div></div></a><p class="footer-note" data-i18n="footerNote">یک رسانه مستقل برای تحلیل فنی و تاکتیکی رئال مادرید؛ فراتر از نتیجه، نزدیک به جزئیات.</p></div>
+    <div class="footer-bottom"><span>© 2026 MOMENTO MADRID</span><span>MADE FOR THE LOVE OF THE GAME</span></div>
+  </div></footer>
+
+  <div class="article-overlay" id="articleOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <article class="article-modal"><button class="close" id="closeModal" aria-label="Close">×</button><div class="kicker" id="modalKicker">TACTICAL ANALYSIS</div><h2 id="modalTitle"></h2><div id="modalBody"></div></article>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+
+<script>
+const translations = {
+ fa:{
+  navHome:"خانه",navAnalysis:"تحلیل‌ها",navTactical:"بینش تاکتیکی",navAbout:"درباره ما",
+  heroEyebrow:"رسانه تحلیلی رئال مادرید",heroTitle:"بازی را<br><em>عمیق‌تر</em> ببین.",heroCopy:"اینجا فقط درباره نتیجه حرف نمی‌زنیم. ساختارها، تصمیم‌ها و جزئیاتی را بررسی می‌کنیم که سرنوشت بازی را می‌سازند.",heroCta:"مطالعه تحلیل‌ها",heroSecondary:"داستان مومنتو",
+  featuredKicker:"THE FEATURED STORY",featuredTitle:"تحلیل منتخب",featuredSub:"روایت تاکتیکی فراتر از نود دقیقه",featureCategory:"تحلیل تاکتیکی",featureTitle:"چگونه رئال مادرید عرض سمت راست را مقابل ویارئال بازیابی کرد؟",featureDesc:"بررسی تغییر جایگاه والورده و آردا گولر، باز شدن کانال راست و تأثیر این جابه‌جایی بر ساختار هجومی رئال مادرید.",readAnalysis:"خواندن تحلیل",
+  latestKicker:"FROM THE NOTEBOOK",latestTitle:"از دفتر تحلیل",latestSub:"ایده‌ها و پرونده‌های تاکتیکی",tagTactical:"بینش تاکتیکی",tagConcept:"مفاهیم فوتبال",tagAnalysis:"تحلیل",card1Title:"عرض در فوتبال مدرن؛ چرا فاصله‌ها اهمیت دارند؟",card1Desc:"نگاهی به نقش وینگرها، فول‌بک‌ها و اشغال هوشمندانه کانال‌های کناری.",card2Title:"پرس از جلو؛ ساختار مهم‌تر از شدت",card2Desc:"چطور زاویه پرس و پوشش پاس‌ها، حریف را به منطقه دلخواه هدایت می‌کند؟",card3Title:"هافبک شماره ۶ و ۸؛ تفاوت در نقش، نه فقط شماره",card3Desc:"بررسی ارتفاع استقرار، زاویه دریافت و ارتباط هافبک‌ها در ساخت بازی.",readMore:"مطالعه بیشتر",
+  aboutKicker:"OUR POINT OF VIEW",aboutTitle:"فوتبال فقط<br><span>اتفاقات بازی نیست.</span>",aboutCopy:"Momento Madrid یک رسانه مستقل برای نگاه دقیق‌تر به رئال مادرید است. ما به جای واکنش‌های عجولانه، سراغ چرایی اتفاقات می‌رویم؛ از ساختار تیمی و تصمیم‌های مربی تا جزئیات فنی بازیکنان. هدف ما ساده است: کمک کنیم بازی را بهتر ببینیم.",principle1:"شفافیت در تحلیل",principle2:"توجه به جزئیات",principle3:"نگاه مستقل",newsletterTitle:"در جریان تحلیل‌های تازه باش.",newsletterDesc:"این بخش در نسخه بعدی به عضویت ایمیلی متصل می‌شود.",newsletterButton:"به‌زودی",footerNote:"یک رسانه مستقل برای تحلیل فنی و تاکتیکی رئال مادرید؛ فراتر از نتیجه، نزدیک به جزئیات."
+ },
+ en:{
+  navHome:"Home",navAnalysis:"Analysis",navTactical:"Tactical Insights",navAbout:"About",
+  heroEyebrow:"A Real Madrid analytical media",heroTitle:"See the game<br><em>deeper.</em>",heroCopy:"We go beyond the scoreline. We explore the structures, decisions and details that shape the game.",heroCta:"Explore analysis",heroSecondary:"Our story",
+  featuredKicker:"THE FEATURED STORY",featuredTitle:"Featured analysis",featuredSub:"A tactical story beyond the ninety minutes",featureCategory:"TACTICAL ANALYSIS",featureTitle:"How Real Madrid restored right-side width against Villarreal",featureDesc:"A look at Valverde and Arda Güler changing positions, reopening the right channel and reshaping Madrid’s attacking structure.",readAnalysis:"Read the analysis",
+  latestKicker:"FROM THE NOTEBOOK",latestTitle:"From the notebook",latestSub:"Tactical ideas and dossiers",tagTactical:"TACTICAL INSIGHT",tagConcept:"FOOTBALL CONCEPTS",tagAnalysis:"ANALYSIS",card1Title:"Width in modern football: why spacing matters",card1Desc:"Exploring the roles of wingers, full-backs and intelligent occupation of wide channels.",card2Title:"The high press: structure over intensity",card2Desc:"How pressing angles and passing-lane coverage guide opponents into targeted areas.",card3Title:"The number 6 and 8: roles, not just numbers",card3Desc:"A look at positioning height, receiving angles and midfield connections in build-up.",readMore:"Read more",
+  aboutKicker:"OUR POINT OF VIEW",aboutTitle:"Football is more<br><span>than what happens.</span>",aboutCopy:"Momento Madrid is an independent media project built to look closer at Real Madrid. Instead of rushed reactions, we explore the why behind the game — from team structures and coaching decisions to the technical details of individual players. Our goal is simple: help you see the game better.",principle1:"Clarity in analysis",principle2:"Attention to detail",principle3:"Independent thinking",newsletterTitle:"Stay close to the latest analysis.",newsletterDesc:"Email subscriptions will be connected in a future release.",newsletterButton:"Coming soon",footerNote:"Independent technical and tactical analysis of Real Madrid. Beyond the scoreline, closer to the details."
+ }
+};
+const articles = {
+ villarreal:{
+  fa:{title:"چگونه رئال مادرید عرض سمت راست را مقابل ویارئال بازیابی کرد؟",body:`<p>یکی از نکات قابل‌توجه این مسابقه، مسئله عرض در سمت راست خط حمله رئال مادرید بود. در بخشی از بازی، حضور آردا گولر در نیم‌فضا و مشارکت نامنظم ترنت در عرض، باعث شد رئال در سمت راست گزینه ثابتی برای کشیدن خط دفاع حریف نداشته باشد.</p><h4>مسئله اصلی: اشغال هم‌زمان فضاها</h4><p>وقتی بازیکن کناری به داخل متمایل می‌شود، تیم به بازیکنی نیاز دارد که عرض را حفظ کند. در غیر این صورت، مدافعان حریف می‌توانند فشرده‌تر شوند و مسیرهای پیشروی مرکزی را ببندند.</p><h4>تغییر نقش‌ها</h4><p>با انتقال والورده به سمت راست و نزدیک‌تر شدن آردا به مرکز زمین، رئال دو کار انجام داد: عرض سمت راست را بهتر تأمین کرد و در مرکز، بازیکنی با کیفیت پاس و خلاقیت بیشتر در اختیار داشت.</p><h4>چرا این تغییر مهم بود؟</h4><p>این جابه‌جایی فقط تعویض موقعیت دو بازیکن نبود؛ تلاشی برای متعادل کردن عرض و عمق حمله بود. حرکت والورده از سمت راست نیز در شکل‌گیری موقعیت گل نقش داشت.</p><p><strong>یادداشت تحریریه:</strong> این مقاله نمونه اولیه قالب انتشار است و باید پیش از انتشار عمومی با ویدئوی مسابقه و داده‌های آماری تکمیل و راستی‌آزمایی شود.</p>`},
+  en:{title:"How Real Madrid restored right-side width against Villarreal",body:`<p>One of the notable themes in this match was the lack of consistent width on Real Madrid’s right flank. With Arda Güler often moving into the half-space and Trent not always providing the outside lane, Madrid sometimes lacked a stable wide outlet.</p><h4>The problem: occupying the same spaces</h4><p>When a wide player moves inside, someone else must hold the width. Without that reference point, the opposition can defend more narrowly and close central progression routes.</p><h4>The positional adjustment</h4><p>By moving Valverde toward the right and bringing Arda closer to the centre, Madrid addressed two needs: a more reliable wide presence and additional creativity in central areas.</p><h4>Why it mattered</h4><p>This was more than a simple positional swap. It was an attempt to rebalance width and depth in the attack. Valverde’s movement from the right also contributed to the goal sequence.</p><p><strong>Editorial note:</strong> This is a starter editorial draft. Verify and enrich it with match footage and statistical data before public release.</p>`}
+ },
+ rightside:{
+  fa:{title:"عرض در فوتبال مدرن؛ چرا فاصله‌ها اهمیت دارند؟",body:`<p>عرض زمین فقط یک ویژگی ظاهری در آرایش تیم نیست؛ ابزاری برای کشیدن ساختار دفاعی حریف و باز کردن فضا در مناطق مرکزی است.</p><h4>سه راه برای ایجاد عرض</h4><ul><li>وینگرِ چسبیده به خط طولی</li><li>حرکت فول‌بک از بیرون</li><li>جابجایی هوشمندانه بازیکنان برای خالی کردن کانال کناری</li></ul><p>نکته کلیدی، حفظ تعادل است: اگر هر دو بازیکن در یک فضا قرار بگیرند، تیم ممکن است هم عرض و هم مسیر پیشروی را از دست بدهد.</p>`},
+  en:{title:"Width in modern football: why spacing matters",body:`<p>Width is not merely a visual feature of a formation. It is a tool for stretching the opposition and opening central spaces.</p><h4>Three ways to create width</h4><ul><li>A winger holding the touchline</li><li>An overlapping full-back</li><li>Rotations that deliberately free the wide channel</li></ul><p>The key is balance. If two players occupy the same lane, a team can lose both width and progression options.</p>`}
+ },
+ press:{
+  fa:{title:"پرس از جلو؛ ساختار مهم‌تر از شدت",body:`<p>پرس مؤثر الزاماً به معنی دویدن بیشتر نیست. هماهنگی خطوط، زاویه نزدیک شدن به صاحب توپ و بستن مسیر پاس بعدی اهمیت بیشتری دارد.</p><h4>محرک‌های پرس</h4><p>پاس رو به عقب، کنترل نامناسب توپ یا دریافت بازیکن در کنار خط می‌تواند علامت شروع فشار هماهنگ باشد.</p>`},
+  en:{title:"The high press: structure over intensity",body:`<p>An effective press is not simply about running harder. Line coordination, approach angles and blocking the next pass are often more important.</p><h4>Pressing triggers</h4><p>A backward pass, a loose first touch or a receiver trapped near the touchline can trigger a coordinated jump.</p>`}
+ },
+ midfield:{
+  fa:{title:"هافبک شماره ۶ و ۸؛ تفاوت در نقش، نه فقط شماره",body:`<p>شماره‌ها به‌تنهایی نقش بازیکن را توضیح نمی‌دهند. ارتفاع استقرار، جهت بدن هنگام دریافت و ارتباط با خطوط جلو، نقش واقعی هافبک را مشخص می‌کند.</p><h4>از دریافت تا پیشروی</h4><p>هافبک ۶ معمولاً به حفظ اتصال دفاع و حمله کمک می‌کند؛ هافبک ۸ می‌تواند با حرکت‌های عمقی، حمل توپ یا حضور در نیم‌فضاها خط دفاعی را تهدید کند. این نقش‌ها بسته به ساختار تیم تغییر می‌کنند.</p>`},
+  en:{title:"The number 6 and 8: roles, not just numbers",body:`<p>Shirt numbers alone do not define a midfielder’s role. Positioning height, body orientation when receiving and connections with the forward line matter more.</p><h4>From receiving to progression</h4><p>A 6 often connects defence and attack, while an 8 can threaten through forward runs, carries and occupation of the half-spaces. The exact responsibilities depend on the team structure.</p>`}
+ }
+};
+let currentLang="fa";
+const $=s=>document.querySelector(s);
+function setLang(lang){
+ currentLang=lang;document.documentElement.lang=lang;document.documentElement.dir=lang==="fa"?"rtl":"ltr";
+ document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(translations[lang][key]!==undefined)el.innerHTML=translations[lang][key]});
+ $("#langBtn").textContent=lang==="fa"?"EN":"FA";
+ document.querySelector('meta[name="description"]').content=lang==="fa"?"Momento Madrid — فراتر از نتیجه؛ تحلیل عمیق فوتبال رئال مادرید.":"Momento Madrid — Beyond the scoreline. Deeper Real Madrid analysis.";
+}
+$("#langBtn").addEventListener("click",()=>setLang(currentLang==="fa"?"en":"fa"));
+$("#menuBtn").addEventListener("click",()=>$("#navLinks").classList.toggle("open"));
+document.querySelectorAll("#navLinks a").forEach(a=>a.addEventListener("click",()=>$("#navLinks").classList.remove("open")));
+function openArticle(id){
+ const article=articles[id]?.[currentLang];if(!article)return;
+ $("#modalTitle").textContent=article.title;$("#modalBody").innerHTML=article.body;$("#modalKicker").textContent=currentLang==="fa"?"پرونده تحلیلی مومنتو":"MOMENTO EDITORIAL FILE";
+ $("#articleOverlay").classList.add("open");document.body.style.overflow="hidden";
+}
+document.querySelectorAll("[data-article]").forEach(el=>el.addEventListener("click",e=>{e.preventDefault();openArticle(el.dataset.article)}));
+function closeArticle(){$("#articleOverlay").classList.remove("open");document.body.style.overflow=""}
+$("#closeModal").addEventListener("click",closeArticle);$("#articleOverlay").addEventListener("click",e=>{if(e.target.id==="articleOverlay")closeArticle()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeArticle()});
+$("#newsletterForm").addEventListener("submit",e=>{e.preventDefault();$("#toast").textContent=currentLang==="fa"?"این قابلیت در نسخه بعدی فعال می‌شود.":"This feature will be available in a future release.";$("#toast").classList.add("show");setTimeout(()=>$("#toast").classList.remove("show"),2600);e.target.reset()});
+</script>
+</body>
+</html>
