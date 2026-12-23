@@ -116,6 +116,53 @@
     @media(max-width:850px){.hero{grid-template-columns:1fr;min-height:0}.hero-photo{min-height:480px;order:0}.hero-panel{order:1}.themes-grid{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}}
     @media(max-width:560px){.container{width:min(100% - 24px,1180px)}.nav{height:66px}.brand{font-size:12px}.brand img{width:38px;height:38px}.hero{padding-top:16px;gap:12px}.hero-photo{min-height:390px}.hero-panel{padding:24px}.themes-grid{gap:9px}.theme-card{min-height:190px}.theme-card img,.theme-card .shade{height:122px}.theme-info{padding:10px}.articles{grid-template-columns:1fr}.section{padding:30px 0}.section-head h2{font-size:21px}.about-strip{align-items:flex-start;flex-direction:column}.theme-options{grid-template-columns:1fr}.lang-btn{padding:8px 10px}}
   </style>
+
+  <style id="theme-gateway-styles">
+    body.gateway-open{overflow:hidden}
+    .theme-gateway{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:22px;background:radial-gradient(ellipse at 50% 0%,rgba(213,174,77,.13),transparent 42%),rgba(7,8,10,.97);backdrop-filter:blur(20px);overflow:auto}
+    .gateway-panel{width:min(920px,100%);max-height:calc(100vh - 44px);overflow:auto;padding:clamp(22px,4vw,42px);border:1px solid rgba(255,255,255,.13);border-radius:24px;background:linear-gradient(145deg,rgba(30,30,30,.97),rgba(12,12,12,.98));box-shadow:0 30px 100px rgba(0,0,0,.55);text-align:center;animation:gateway-in .55s cubic-bezier(.2,.8,.2,1) both}
+    @keyframes gateway-in{from{opacity:0;transform:translateY(22px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+    .gateway-brand{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:24px;color:#e3c36d;font-size:12px;font-weight:800;letter-spacing:2px}
+    .gateway-brand img{width:38px;height:38px;object-fit:contain}
+    .gateway-panel h2{font-size:clamp(25px,4vw,38px);line-height:1.35;margin:10px 0 8px}
+    .gateway-subtitle{color:#aaa69b;font-size:13px;margin:0 auto 25px;max-width:560px}
+    .gateway-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;text-align:right}
+    .gateway-option{display:grid;grid-template-columns:86px minmax(0,1fr) 22px;align-items:center;gap:13px;min-height:112px;padding:10px;border:1px solid rgba(255,255,255,.12);border-radius:14px;background:rgba(255,255,255,.035);color:#f4f1e9;text-align:inherit;cursor:pointer;transition:transform .2s,border-color .2s,background .2s;}
+    .gateway-option:hover{transform:translateY(-2px);border-color:var(--era-accent);background:rgba(255,255,255,.07)}
+    .gateway-option:focus-visible{outline:2px solid var(--era-accent);outline-offset:3px}
+    .gateway-option.selected{border-color:var(--era-accent);background:color-mix(in srgb,var(--era-accent) 11%,rgba(255,255,255,.04));box-shadow:inset 0 0 0 1px var(--era-accent)}
+    .gateway-kit{width:86px;height:90px;border-radius:9px;overflow:hidden;background:#090909;display:flex;align-items:center;justify-content:center}
+    .gateway-kit img{width:100%;height:100%;object-fit:contain;object-position:center;background:#090909}
+    .gateway-option[data-id="momento"] .gateway-kit img{padding:8px;object-fit:contain}
+    .gateway-copy{min-width:0}
+    .gateway-year{display:block;color:var(--era-accent);font-size:10px;font-weight:800;letter-spacing:1.1px;margin-bottom:3px}
+    .gateway-name{display:block;font-size:14px;font-weight:800;line-height:1.4}
+    .gateway-fa{display:block;color:#aaa69b;font-size:11px;margin-top:3px}
+    .gateway-swatches{display:flex;gap:5px;margin-top:7px}
+    .gateway-swatches i{width:11px;height:11px;border:1px solid rgba(255,255,255,.25);border-radius:50%}
+    .gateway-check{width:21px;height:21px;border:1px solid rgba(255,255,255,.3);border-radius:50%;display:grid;place-items:center;color:transparent;font-size:12px}
+    .gateway-option.selected .gateway-check{background:var(--era-accent);border-color:var(--era-accent);color:#111}
+    .gateway-foot{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-top:22px;color:#85817a;font-size:10px}
+    .gateway-hint{letter-spacing:2px;color:#b8a36a;font-weight:800}
+    .transition-screen{position:fixed;inset:0;z-index:1100;display:none;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 42%,color-mix(in srgb,var(--accent) 15%,#101010),#080808 65%);overflow:hidden}
+    .transition-screen.active{display:flex;animation:fade-in .35s ease both}
+    @keyframes fade-in{from{opacity:0}to{opacity:1}}
+    .transition-content{display:flex;flex-direction:column;align-items:center;text-align:center;gap:17px;padding:24px}
+    .portrait-halo{width:clamp(150px,22vw,218px);height:clamp(150px,22vw,218px);position:relative;border-radius:50%;overflow:hidden;isolation:isolate;border:1px solid rgba(255,255,255,.2);box-shadow:0 0 0 9px rgba(255,255,255,.025),0 0 65px color-mix(in srgb,var(--accent) 32%,transparent)}
+    .portrait-halo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+    .portrait-soft{filter:blur(13px) brightness(.8) saturate(.85);transform:scale(1.14)}
+    .portrait-sharp{object-position:center 18%;-webkit-mask-image:radial-gradient(circle at 50% 31%,#000 0%,#000 20%,rgba(0,0,0,.82) 34%,transparent 73%);mask-image:radial-gradient(circle at 50% 31%,#000 0%,#000 20%,rgba(0,0,0,.82) 34%,transparent 73%)}
+    .portrait-ring{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(255,255,255,.28);box-shadow:inset 0 0 24px rgba(0,0,0,.3)}
+    .transition-brand{font-size:12px;letter-spacing:4px;font-weight:900;color:#eee}
+    .transition-brand span{color:var(--accent)}
+    .loading-track{width:190px;height:2px;background:rgba(255,255,255,.13);overflow:hidden;border-radius:5px}
+    .loading-track span{display:block;width:40%;height:100%;background:var(--accent);box-shadow:0 0 12px var(--accent);animation:loading 1.15s ease-in-out infinite}
+    @keyframes loading{0%{transform:translateX(-150%)}100%{transform:translateX(350%)}}
+    .loading-caption{font-size:11px;color:#a8a39a}
+    @media(max-width:640px){.theme-gateway{padding:10px}.gateway-panel{max-height:calc(100vh - 20px);padding:22px 15px;border-radius:18px}.gateway-options{grid-template-columns:1fr;gap:8px}.gateway-option{min-height:90px;grid-template-columns:70px minmax(0,1fr) 20px;padding:8px}.gateway-kit{width:70px;height:72px}.gateway-name{font-size:13px}.gateway-foot{flex-direction:column;gap:4px}.gateway-brand{margin-bottom:15px}}
+    @media(prefers-reduced-motion:reduce){.gateway-panel,.transition-screen,.loading-track span{animation:none!important;transition:none!important}}
+  </style>
+
 </head>
 <body>
 <header class="topbar">
@@ -126,12 +173,10 @@
     </a>
     <nav class="navlinks" aria-label="ناوبری">
       <a href="#home" data-fa="خانه" data-en="Home">خانه</a>
-      <a href="#themes" data-fa="تم‌های تاریخی" data-en="Historic kits">تم‌های تاریخی</a>
       <a href="#analysis" data-fa="تحلیل‌ها" data-en="Analysis">تحلیل‌ها</a>
       <a href="#about" data-fa="درباره ما" data-en="About">درباره ما</a>
     </nav>
     <div class="nav-actions">
-      <button class="icon-btn" id="openThemes" aria-label="انتخاب تم">◐ <span data-fa="تم‌ها" data-en="Themes">تم‌ها</span></button>
       <button class="lang-btn" id="langToggle">EN</button>
     </div>
   </div>
@@ -154,18 +199,10 @@
       </div>
       <div class="actions">
         <a class="btn" href="#analysis" data-fa="ورود به تحلیل‌ها ←" data-en="Explore analysis →">ورود به تحلیل‌ها ←</a>
-        <button class="btn secondary" id="heroThemes" data-fa="انتخاب تم فصل‌ها" data-en="Explore season themes">انتخاب تم فصل‌ها</button>
       </div>
     </div>
   </section>
 
-  <section class="container section" id="themes">
-    <div class="section-head">
-      <div><div class="eyebrow" data-fa="رنگ‌هایی از خاطرات" data-en="COLORS OF MEMORY">رنگ‌هایی از خاطرات</div><h2 data-fa="تاریخ رئال، به انتخاب تو" data-en="Madrid history, your colors">تاریخ رئال، به انتخاب تو</h2></div>
-      <p data-fa="تم سایت را با لباس‌های خاطره‌انگیز باشگاه تغییر بده." data-en="Change the site's look with iconic Madrid kits.">تم سایت را با لباس‌های خاطره‌انگیز باشگاه تغییر بده.</p>
-    </div>
-    <div class="themes-grid" id="themeCards"></div>
-  </section>
 
   <section class="container section" id="analysis">
     <div class="section-head">
@@ -175,7 +212,7 @@
     <div class="articles">
       <article class="article"><div class="tag" data-fa="تحلیل تاکتیکی" data-en="TACTICAL ANALYSIS">تحلیل تاکتیکی</div><h3 data-fa="چگونه عرض سمت راست، ساختار حمله را تغییر می‌دهد؟" data-en="How right-side width changes the attacking structure">چگونه عرض سمت راست، ساختار حمله را تغییر می‌دهد؟</h3><p data-fa="یک نمونه از نگاه تحلیلی مومنتو؛ بررسی نقش‌ها، فضاها و تغییرات در جریان مسابقه." data-en="A sample of the Momento approach: roles, spaces and in-game adjustments.">یک نمونه از نگاه تحلیلی مومنتو؛ بررسی نقش‌ها، فضاها و تغییرات در جریان مسابقه.</p><a class="text-link" href="mailto:hello@momentomadrid.com" data-fa="به‌زودی بیشتر بخوانید ←" data-en="Read more soon →">به‌زودی بیشتر بخوانید ←</a></article>
       <article class="article"><div class="tag" data-fa="آرشیو مسابقات" data-en="MATCH ARCHIVE">آرشیو مسابقات</div><h3 data-fa="هر مسابقه، یک روایت مستقل" data-en="Every match has its own story">هر مسابقه، یک روایت مستقل</h3><p data-fa="آرشیوی برای مرور مسابقات، الگوهای تکرارشونده و تصمیم‌های سرنوشت‌ساز." data-en="An archive for matches, recurring patterns and decisive choices.">آرشیوی برای مرور مسابقات، الگوهای تکرارشونده و تصمیم‌های سرنوشت‌ساز.</p><a class="text-link" href="#about" data-fa="درباره پروژه ←" data-en="About the project →">درباره پروژه ←</a></article>
-      <article class="article"><div class="tag" data-fa="نگاه فنی" data-en="TECHNICAL VIEW">نگاه فنی</div><h3 data-fa="جزئیاتی که در نگاه اول دیده نمی‌شوند" data-en="The details you might miss">جزئیاتی که در نگاه اول دیده نمی‌شوند</h3><p data-fa="از ساختار پرس تا اشغال نیم‌فضاها؛ فوتبال را با جزئیات بیشتری تماشا کنیم." data-en="From pressing structures to half-space occupation: see the game in greater detail.">از ساختار پرس تا اشغال نیم‌فضاها؛ فوتبال را با جزئیات بیشتری تماشا کنیم.</p><a class="text-link" href="#themes" data-fa="تجربه تم‌ها ←" data-en="Explore themes →">تجربه تم‌ها ←</a></article>
+      <article class="article"><div class="tag" data-fa="نگاه فنی" data-en="TECHNICAL VIEW">نگاه فنی</div><h3 data-fa="جزئیاتی که در نگاه اول دیده نمی‌شوند" data-en="The details you might miss">جزئیاتی که در نگاه اول دیده نمی‌شوند</h3><p data-fa="از ساختار پرس تا اشغال نیم‌فضاها؛ فوتبال را با جزئیات بیشتری تماشا کنیم." data-en="From pressing structures to half-space occupation: see the game in greater detail.">از ساختار پرس تا اشغال نیم‌فضاها؛ فوتبال را با جزئیات بیشتری تماشا کنیم.</p><a class="text-link" href="#about" data-fa="درباره مومنتو ←" data-en="About Momento →">درباره مومنتو ←</a></article>
     </div>
   </section>
 
@@ -188,33 +225,40 @@
 </main>
 <footer><div class="container footer-row"><span>© <span id="year"></span> MOMENTO MADRID</span><span data-fa="مستقل؛ برای عشق به جزئیات بازی." data-en="Independent. Driven by the details of the game.">مستقل؛ برای عشق به جزئیات بازی.</span></div></footer>
 
-<div class="modal-backdrop" id="welcomeModal" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
-  <div class="modal welcome">
-    <img src="assets/logo-momento.png" alt="">
-    <div class="eyebrow" data-fa="خوش آمدی به مومنتو مادرید" data-en="WELCOME TO MOMENTO MADRID">خوش آمدی به مومنتو مادرید</div>
-    <h2 id="welcomeTitle" data-fa="این فصل، با چه رنگی؟" data-en="Which colors tell your Madrid story?">این فصل، با چه رنگی؟</h2>
-    <p data-fa="تم فصل جاری به‌صورت پیش‌فرض فعال است. دوست داری رنگ سایت را تغییر بدهی؟" data-en="The current-season theme is selected by default. Would you like to explore other colors?">تم فصل جاری به‌صورت پیش‌فرض فعال است. دوست داری رنگ سایت را تغییر بدهی؟</p>
-    <div class="welcome-actions"><button class="btn" id="welcomeChoose" data-fa="انتخاب تم رنگی" data-en="Choose a theme">انتخاب تم رنگی</button><button class="btn secondary" id="welcomeKeep" data-fa="همین خوبه" data-en="Keep this theme">همین خوبه</button></div>
+<div class="theme-gateway" id="themeGateway" role="dialog" aria-modal="true" aria-labelledby="gatewayTitle">
+  <div class="gateway-panel">
+    <div class="gateway-brand"><img src="assets/logo-momento.png" alt="Momento Madrid"><span>MOMENTO MADRID</span></div>
+    <div class="eyebrow" data-fa="هر فصل، یک خاطره؛ هر خاطره، یک رنگ" data-en="EVERY SEASON HAS ITS COLORS">هر فصل، یک خاطره؛ هر خاطره، یک رنگ</div>
+    <h2 id="gatewayTitle" data-fa="با کدام فصل وارد مادرید می‌شوی؟" data-en="Which Madrid season will you step into?">با کدام فصل وارد مادرید می‌شوی؟</h2>
+    <p class="gateway-subtitle" data-fa="فصل محبوبت را انتخاب کن تا مومنتو با رنگ‌و‌حال همان روزها برایت باز شود." data-en="Choose your favourite era and experience Momento in its colors.">فصل محبوبت را انتخاب کن تا مومنتو با رنگ‌و‌حال همان روزها برایت باز شود.</p>
+    <div class="gateway-options" id="gatewayOptions"></div>
+    <div class="gateway-foot"><span data-fa="انتخابت برای ورودهای بعدی ذخیره می‌شود." data-en="Your choice is saved for future visits.">انتخابت برای ورودهای بعدی ذخیره می‌شود.</span><span class="gateway-hint">SELECT YOUR ERA</span></div>
   </div>
 </div>
 
-<div class="modal-backdrop" id="themesModal" role="dialog" aria-modal="true" aria-labelledby="themesTitle">
-  <div class="modal">
-    <div class="modal-head"><div><h2 id="themesTitle" data-fa="تم رنگی موردعلاقه‌ات را انتخاب کن" data-en="Choose your Madrid colors">تم رنگی موردعلاقه‌ات را انتخاب کن</h2><p data-fa="هر تم، ادای احترامی به یک فصل و خاطره است." data-en="Every theme celebrates a season and a memory.">هر تم، ادای احترامی به یک فصل و خاطره است.</p></div><button class="close" id="closeThemes" aria-label="Close">×</button></div>
-    <div class="theme-options" id="themeOptions"></div>
+<div class="transition-screen" id="transitionScreen" aria-hidden="true">
+  <div class="transition-content">
+    <div class="portrait-halo" id="portraitHalo">
+      <img class="portrait-soft" id="portraitSoft" src="assets/kit-2027.jpg" alt="">
+      <img class="portrait-sharp" id="portraitSharp" src="assets/kit-2027.jpg" alt="">
+      <div class="portrait-ring"></div>
+    </div>
+    <div class="transition-brand">MOMENTO <span>MADRID</span></div>
+    <div class="loading-track"><span></span></div>
+    <div class="loading-caption" data-fa="در حال آماده‌سازی تجربه مومنتو..." data-en="Preparing your Momento experience...">در حال آماده‌سازی تجربه مومنتو...</div>
   </div>
 </div>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
 const themes = [
- {id:"2012",year:"2011–12",name:"Golden Madrid",fa:"طلایی و سفید",image:"assets/kit-2012.jpg",position:"16%",colors:["#D5B45A","#F7F5EB","#252525"],vars:{bg:"#101010",surface:"#1b1a17",surface2:"#28251e",text:"#f7f3e8",muted:"#b9b1a0",accent:"#D5B45A",contrast:"#15130e"}},
- {id:"2014",year:"2013–14",name:"La Décima",fa:"سفید، مشکی و نارنجی",image:"assets/kit-2014.jpg",position:"17%",colors:["#F5F5F2","#222222","#E58A42"],vars:{bg:"#111111",surface:"#1d1c1b",surface2:"#292725",text:"#f5f3ef",muted:"#aaa49c",accent:"#E58A42",contrast:"#17120d"}},
- {id:"2017",year:"2016–17",name:"Purple Madrid",fa:"بنفش و سفید",image:"assets/kit-2017.jpg",position:"15%",colors:["#7661A8","#F6F5F2","#28222f"],vars:{bg:"#100e15",surface:"#1d1925",surface2:"#292334",text:"#f6f2fb",muted:"#b4aabd",accent:"#9b83d0",contrast:"#130f1b"}},
- {id:"2018",year:"2017–18",name:"Blue Madrid",fa:"آبی و سفید",image:"assets/kit-2018.jpg",position:"13%",colors:["#315B9A","#F4F4F2","#242424"],vars:{bg:"#0d1420",surface:"#152238",surface2:"#20314b",text:"#f1f5fb",muted:"#aab8ca",accent:"#6f9edb",contrast:"#08111e"}},
- {id:"2022",year:"2021–22",name:"Benzema Era",fa:"آبی و نارنجی",image:"assets/kit-2022.jpg",position:"17%",colors:["#244B86","#E77B36","#F5F5F2"],vars:{bg:"#10151e",surface:"#192333",surface2:"#243348",text:"#f4f5f6",muted:"#aeb9c7",accent:"#e58a47",contrast:"#1b120b"}},
- {id:"2024",year:"2023–24",name:"White & Gold",fa:"زرد، مشکی و سفید",image:"assets/kit-2024.jpg",position:"13%",colors:["#E7C92F","#171717","#F5F5F2"],vars:{bg:"#11110d",surface:"#1d1c16",surface2:"#2a281d",text:"#f7f5eb",muted:"#b5b19d",accent:"#E7C92F",contrast:"#17160d"}},
- {id:"2027",year:"2026–27",name:"Current Season",fa:"صورتی، سبز و سفید",image:"assets/kit-2027.jpg",position:"14%",colors:["#E9A7BE","#6E9C78","#F8F3ED"],vars:{bg:"#14201b",surface:"#1d2c25",surface2:"#293b32",text:"#f8f3ed",muted:"#b6c3b9",accent:"#e9a7be",contrast:"#2b1721"}},
+ {id:"2012",year:"2011–12",name:"Golden Madrid",fa:"طلایی و سفید",image:"assets/kit-2012.jpg",position:"10%",colors:["#D5B45A","#F7F5EB","#252525"],vars:{bg:"#101010",surface:"#1b1a17",surface2:"#28251e",text:"#f7f3e8",muted:"#b9b1a0",accent:"#D5B45A",contrast:"#15130e"}},
+ {id:"2014",year:"2013–14",name:"La Décima",fa:"سفید، مشکی و نارنجی",image:"assets/kit-2014.jpg",position:"18%",colors:["#F5F5F2","#222222","#E58A42"],vars:{bg:"#111111",surface:"#1d1c1b",surface2:"#292725",text:"#f5f3ef",muted:"#aaa49c",accent:"#E58A42",contrast:"#17120d"}},
+ {id:"2017",year:"2016–17",name:"Purple Madrid",fa:"بنفش و سفید",image:"assets/kit-2017.jpg",position:"22%",colors:["#7661A8","#F6F5F2","#28222f"],vars:{bg:"#100e15",surface:"#1d1925",surface2:"#292334",text:"#f6f2fb",muted:"#b4aabd",accent:"#9b83d0",contrast:"#130f1b"}},
+ {id:"2018",year:"2017–18",name:"Blue Madrid",fa:"آبی و سفید",image:"assets/kit-2018.jpg",position:"22%",colors:["#315B9A","#F4F4F2","#242424"],vars:{bg:"#0d1420",surface:"#152238",surface2:"#20314b",text:"#f1f5fb",muted:"#aab8ca",accent:"#6f9edb",contrast:"#08111e"}},
+ {id:"2022",year:"2021–22",name:"Benzema Era",fa:"آبی و نارنجی",image:"assets/kit-2022.jpg",position:"16%",colors:["#244B86","#E77B36","#F5F5F2"],vars:{bg:"#10151e",surface:"#192333",surface2:"#243348",text:"#f4f5f6",muted:"#aeb9c7",accent:"#e58a47",contrast:"#1b120b"}},
+ {id:"2024",year:"2023–24",name:"White & Gold",fa:"زرد، مشکی و سفید",image:"assets/kit-2024.jpg",position:"20%",colors:["#E7C92F","#171717","#F5F5F2"],vars:{bg:"#11110d",surface:"#1d1c16",surface2:"#2a281d",text:"#f7f5eb",muted:"#b5b19d",accent:"#E7C92F",contrast:"#17160d"}},
+ {id:"2027",year:"2026–27",name:"Current Season",fa:"صورتی، سبز و سفید",image:"assets/kit-2027.jpg",position:"18%",colors:["#E9A7BE","#6E9C78","#F8F3ED"],vars:{bg:"#14201b",surface:"#1d2c25",surface2:"#293b32",text:"#f8f3ed",muted:"#b6c3b9",accent:"#e9a7be",contrast:"#2b1721"}},
  {id:"momento",year:"ORIGINAL",name:"Momento Madrid",fa:"مشکی و طلایی",image:"assets/logo-momento.png",position:"center",colors:["#111111","#D5AE4D","#FFFFFF"],vars:{bg:"#101010",surface:"#191919",surface2:"#222222",text:"#f4f1e9",muted:"#aaa69b",accent:"#d5ae4d",contrast:"#111111"}}
 ];
 const root=document.documentElement;
@@ -225,32 +269,45 @@ function applyTheme(id,save=true){
  const v=t.vars;
  root.style.setProperty("--bg",v.bg);root.style.setProperty("--surface",v.surface);root.style.setProperty("--surface-2",v.surface2);
  root.style.setProperty("--text",v.text);root.style.setProperty("--muted",v.muted);root.style.setProperty("--accent",v.accent);root.style.setProperty("--accent-contrast",v.contrast);
- if(save){localStorage.setItem("mm-theme",id);localStorage.setItem("mm-theme-picked","1");}
- document.querySelectorAll(".theme-option").forEach(el=>el.classList.toggle("active",el.dataset.id===id));
+ if(save)localStorage.setItem("mm-theme",id);
+ return t;
 }
-function themeCard(t){
- const b=document.createElement("button");b.className="theme-card";b.type="button";b.innerHTML=`<img src="${t.image}" alt="${t.name} ${t.year}" loading="lazy" style="object-position:center ${t.position};${t.id==="momento"?"object-fit:contain;padding:12px;background:#101010;":""}"><div class="shade"></div><div class="theme-info"><div class="theme-year">${t.year}</div><div class="theme-name">${t.name}</div><div class="swatches">${t.colors.map(c=>`<i class="swatch" style="background:${c}"></i>`).join("")}</div></div>`;
- b.addEventListener("click",()=>{applyTheme(t.id);toast(lang==="fa"?`تم ${t.name} فعال شد`:`${t.name} theme applied`)});return b;
+function renderGateway(){
+ const host=$("#gatewayOptions");
+ const active=localStorage.getItem("mm-theme")||"2027";
+ host.innerHTML=themes.map(t=>`<button class="gateway-option ${t.id===active?"selected":""}" data-id="${t.id}" type="button" style="--era-accent:${t.colors[0]}">
+  <span class="gateway-kit"><img src="${t.image}" alt="${t.name} ${t.year}" style="object-position:center ${t.position}" loading="eager"></span>
+  <span class="gateway-copy"><span class="gateway-year">${t.year}</span><span class="gateway-name">${t.name}</span><span class="gateway-fa">${t.fa}</span><span class="gateway-swatches">${t.colors.map(c=>`<i style="background:${c}"></i>`).join("")}</span></span>
+  <span class="gateway-check">✓</span></button>`).join("");
+ host.querySelectorAll(".gateway-option").forEach(btn=>btn.addEventListener("click",()=>chooseTheme(btn.dataset.id)));
 }
-function buildThemes(){
- $("#themeCards").replaceChildren(...themes.map(themeCard));
- $("#themeOptions").innerHTML=themes.map(t=>`<button class="theme-option" data-id="${t.id}" type="button"><img src="${t.image}" alt="" loading="lazy" style="object-position:center ${t.position};${t.id==="momento"?"object-fit:contain;padding:4px;background:#101010;":""}"><span class="option-meta"><strong>${t.year} · ${t.name}</strong><small>${t.fa}</small><span class="mini-swatches">${t.colors.map(c=>`<i style="background:${c}"></i>`).join("")}</span></span></button>`).join("");
- document.querySelectorAll(".theme-option").forEach(b=>b.addEventListener("click",()=>{applyTheme(b.dataset.id);$("#themesModal").classList.remove("open");toast(lang==="fa"?"تم سایت تغییر کرد":"Theme updated");}));
+function chooseTheme(id){
+ const t=themes.find(x=>x.id===id)||themes.find(x=>x.id==="2027");
+ applyTheme(t.id,true);
+ const soft=$("#portraitSoft"),sharp=$("#portraitSharp"),halo=$("#portraitHalo");
+ soft.src=t.image;sharp.src=t.image;
+ sharp.style.objectPosition=`center ${t.position}`;
+ halo.style.setProperty("--portrait-accent",t.colors[0]);
+ $("#themeGateway").style.display="none";
+ $("#transitionScreen").classList.add("active");
+ $("#transitionScreen").setAttribute("aria-hidden","false");
+ document.body.classList.add("gateway-open");
+ sessionStorage.setItem("mm-theme-reload-pass","1");
+ window.setTimeout(()=>window.location.reload(),1450);
 }
-function openThemes(){$("#themesModal").classList.add("open")}
-function toast(s){const t=$("#toast");t.textContent=s;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200)}
 function setLang(next){lang=next;document.documentElement.lang=next;document.documentElement.dir=next==="fa"?"rtl":"ltr";document.querySelectorAll("[data-fa]").forEach(el=>{el.innerHTML=el.dataset[next]});$("#langToggle").textContent=next==="fa"?"EN":"FA"}
-buildThemes();
-const saved=localStorage.getItem("mm-theme");
-applyTheme(saved||"2027",false);
-$("#openThemes").addEventListener("click",openThemes);$("#heroThemes").addEventListener("click",openThemes);
-$("#closeThemes").addEventListener("click",()=>$("#themesModal").classList.remove("open"));
-$("#themesModal").addEventListener("click",e=>{if(e.target.id==="themesModal")e.currentTarget.classList.remove("open")});
-$("#welcomeChoose").addEventListener("click",()=>{$("#welcomeModal").classList.remove("open");openThemes()});
-$("#welcomeKeep").addEventListener("click",()=>{$("#welcomeModal").classList.remove("open");localStorage.setItem("mm-theme-picked","1")});
 $("#langToggle").addEventListener("click",()=>setLang(lang==="fa"?"en":"fa"));
 $("#year").textContent=new Date().getFullYear();
-if(!localStorage.getItem("mm-theme-picked"))setTimeout(()=>$("#welcomeModal").classList.add("open"),650);
+const saved=localStorage.getItem("mm-theme")||"2027";
+applyTheme(saved,false);
+renderGateway();
+if(sessionStorage.getItem("mm-theme-reload-pass")==="1"){
+ sessionStorage.removeItem("mm-theme-reload-pass");
+ $("#themeGateway").style.display="none";
+}else{
+ document.body.classList.add("gateway-open");
+ $("#themeGateway").style.display="flex";
+}
 </script>
 </body>
 </html>
