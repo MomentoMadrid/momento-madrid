@@ -1,9 +1,8 @@
-const CACHE_NAME = "momento-madrid-pwa-v1";
+const CACHE_NAME = "momento-madrid-pwa-v2";
 const CORE_ASSETS = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
-  "./assets/pwa-icon.svg",
   "./assets/logo-momento.png",
   "./assets/hero-bernabeu.webp",
   "./assets/Vazirmatn-Variable.woff2"
